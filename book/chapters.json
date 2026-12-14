@@ -1,0 +1,40 @@
+{
+  "book": "润泽说 道可道之楚辞",
+  "version": "0.1.0",
+  "source": "王逸《楚辞章句》十七卷本",
+  "collation": "洪兴祖《楚辞补注》",
+  "count": 1,
+  "pages": 1,
+  "volumes": [
+    {"v": 1, "title": "离骚经", "status": "样张：CC001 已成"},
+    {"v": 2, "title": "九歌", "status": "规划"},
+    {"v": 3, "title": "天问", "status": "规划"},
+    {"v": 4, "title": "九章", "status": "规划"},
+    {"v": 5, "title": "远游", "status": "规划"},
+    {"v": 6, "title": "卜居", "status": "规划"},
+    {"v": 7, "title": "渔父", "status": "规划"},
+    {"v": 8, "title": "九辩", "status": "规划"},
+    {"v": 9, "title": "招魂", "status": "规划"},
+    {"v": 10, "title": "大招", "status": "规划"},
+    {"v": 11, "title": "惜誓", "status": "规划"},
+    {"v": 12, "title": "招隐士", "status": "规划"},
+    {"v": 13, "title": "七谏", "status": "规划"},
+    {"v": 14, "title": "哀时命", "status": "规划"},
+    {"v": 15, "title": "九怀", "status": "规划"},
+    {"v": 16, "title": "九叹", "status": "规划"},
+    {"v": 17, "title": "九思", "status": "规划"}
+  ],
+  "chapters": [
+    {
+      "id": "CC001",
+      "order": 1,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·首章：帝高阳之苗裔兮",
+      "file": "CC001-离骚经首章.md",
+      "page": "p/CC001.html",
+      "fig": "CC001.svg",
+      "verses": 8,
+      "sections": 11
+    }
+  ]
+}

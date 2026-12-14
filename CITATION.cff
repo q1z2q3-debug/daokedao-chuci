@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "如引用本库，请标明书名、作者与版本号"
+title: "润泽说 道可道之楚辞"
+authors:
+  - family-names: "润泽"
+    name-suffix: "博士"
+version: 0.1.0
+date-released: 2026-12-15
+license: CC-BY-NC-SA-4.0
+url: "https://q1z2q3-debug.github.io/daokedao-chuci/"
+repository-code: "https://github.com/q1z2q3-debug/daokedao-chuci"
+abstract: "《楚辞》通释读本样张：王逸《楚辞章句》为底本，参校洪兴祖《楚辞补注》。十一节同构、四层分离，第一篇事例为《离骚经》首章。"
+keywords:
+  - 楚辞
+  - 离骚
+  - 王逸章句
+  - 道可道

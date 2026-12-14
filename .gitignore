@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.crop_*.png
+_check.js
+*.log
+# 安装包只走 Release，APK 不入库
+*.apk
