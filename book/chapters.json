@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 45,
-  "pages": 45,
+  "count": 48,
+  "pages": 48,
   "volumes": [
     {
       "v": 1,
@@ -14,7 +14,7 @@
     {
       "v": 2,
       "title": "九歌",
-      "status": "规划"
+      "status": "样张：CC046–CC048 已成（前三篇 / 十一篇规划；每含兮之句一行【经】）"
     },
     {
       "v": 3,
@@ -677,6 +677,45 @@
       "verses": 4,
       "sections": 11,
       "note_rows": 4
+    },
+    {
+      "id": "CC046",
+      "order": 46,
+      "vol": "卷二 九歌",
+      "title": "九歌·第一篇：东皇太一",
+      "file": "CC046-东皇太一.md",
+      "page": "p/CC046.html",
+      "fig": "CC046.svg",
+      "notes": "notes/CC046.md",
+      "verses": 15,
+      "sections": 11,
+      "note_rows": 15
+    },
+    {
+      "id": "CC047",
+      "order": 47,
+      "vol": "卷二 九歌",
+      "title": "九歌·第二篇：云中君",
+      "file": "CC047-云中君.md",
+      "page": "p/CC047.html",
+      "fig": "CC047.svg",
+      "notes": "notes/CC047.md",
+      "verses": 14,
+      "sections": 11,
+      "note_rows": 14
+    },
+    {
+      "id": "CC048",
+      "order": 48,
+      "vol": "卷二 九歌",
+      "title": "九歌·第三篇：湘君",
+      "file": "CC048-湘君.md",
+      "page": "p/CC048.html",
+      "fig": "CC048.svg",
+      "notes": "notes/CC048.md",
+      "verses": 38,
+      "sections": 11,
+      "note_rows": 38
     }
   ]
 }

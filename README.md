@@ -1,7 +1,7 @@
 # 润泽说 道可道之楚辞
 
 > 风骚两源，缺其一，则补其一。
-> **本库当前为 `v0.12.0` 样张阶段：**卷一《离骚经》全篇经文已成 45 课**，其余十六卷仍规划，不是全书。**
+> **本库当前为 `v0.13.0` 样张阶段：**卷一《离骚经》全篇 45 课 + 卷二《九歌》前三篇 3 课**，其余卷目仍规划，不是全书。**
 
 作者：润泽（润泽博士）· 许可 CC BY-NC-SA 4.0（经文属公有领域）
 站点：https://q1z2q3-debug.github.io/daokedao-chuci/ · Pages 走 `main:/docs`
@@ -36,7 +36,7 @@
 python3 scripts/build_site.py    # 课稿 md + SVG → docs/ 全站
 ```
 
-## 四、已成四十五课（卷一全篇 / 十七卷规划）
+## 四、已成四十八课（卷一全篇 + 卷二前三篇 / 十七卷规划）
 
 **`CC001`《离骚经·首章：帝高阳之苗裔兮》**：八句（世系—生辰—命名），十一节全备，义理图一幅、少儿／成人双卡、小字附录八句。选它的理由：整部的第一课不是"志向"，是**来处**——三件可核的事，正是「把关键字放回它造出来的那一刻」的用武之地。
 
@@ -62,7 +62,11 @@ python3 scripts/build_site.py    # 课稿 md + SVG → docs/ 全站
 
 **`CC045` 是全库同构口径的唯一例外**：底本「乱曰」卒章自然只余 2 联 4 句，`verses=4`／`note_rows=4`、四层 2/26/9/11，领辞「乱曰：已矣哉！」全文照录于课稿第四节与附录凡例、不计入逐句对照四句。归课三候选与取舍详见 `AUDIT-CC043.md`；**判据一字未动**，`audit.py` 按 `chapters.json` 与 `BASE_VERSES` 数据驱动自动适配。上批预告的「抑志而弭节兮」至「蜷局顾而不行」落在 `CC044`，本批按底本续完卒章，不为凑四联八句改分段。
 
-四十五课各有 `book/notes/CCxxx.md` 小字附录注解，逐句【原文】【释文】【小注】【校记】，小注逐条回指课稿第四节「底本注语辑录」。
+**卷二《九歌》开卷批（CC046–CC048）**：`CC046` 东皇太一（15 句）、`CC047` 云中君（14 句）、`CC048` 湘君（38 句），依王逸《楚辞章句》卷二次序连续开篇，不跳篇。
+
+**卷内口径（详见 `AUDIT-CC045.md`）**：《九歌》兮在每句之中，与《离骚》兮在上句末不同，故卷二按「**一课一篇**」、课号 `CC046`–`CC056` 连排十一篇，**每一含兮之句为一行【经】**，不切四联八句；十一节骨架、四层分离、辞三判、名物三件、双卡、五色 SVG、逐句小字附录（原文／释文／小注／校记四行）、注语辑录与异文存疑层全部保留。`audit.py` 与 `build_site.py` 一字未动，按 `chapters.json` 的 `verses`／`note_rows` 数据驱动自动适配；`book/体例.md` 一字未动，「一卷一课 vs 四联八句一课」分岔原样留档。
+
+四十八课各有 `book/notes/CCxxx.md` 小字附录注解，逐句【原文】【释文】【小注】【校记】，小注逐条回指课稿第四节「底本注语辑录」。
 
 ## 五、结构
 
@@ -70,13 +74,13 @@ python3 scripts/build_site.py    # 课稿 md + SVG → docs/ 全站
 VERSION / DESCRIPTION / CHANGELOG.md / LICENSE
 README.md
 book/体例.md              唯一体例源
-book/chapters.json        篇目检索表（count 记已成课数，volumes 记十七卷规划）
-book/CCxxx-*.md          逐课母本（唯一内容源），现 CC001–CC045
+book/chapters.json        篇目检索表（count 记已成课数，volumes 记十七卷规划；卷二逐篇句数见各课 verses）
+book/CCxxx-*.md          逐课母本（唯一内容源），现 CC001–CC048
 book/notes/CCxxx.md       逐课小字附录注解（八句 × 四行：原文/释文/小注/校记）
 assets/fig/CCxxx.svg      逐课手写 SVG 义理图，760×540，纸墨五色
 scripts/build_site.py     md → docs（单文件自包含、零外链）
-scripts/audit.py          按 chapters.json 遍历的全库硬项验收（678 项）
-AUDIT-CCxxx.md            逐次开课前核对留档（CC001／CC002／CC003／CC008／CC013／CC018／CC023／CC028／CC033／CC038／CC043）
+scripts/audit.py          按 chapters.json 遍历的全库硬项验收（723 项）
+AUDIT-CCxxx.md            逐次开课前核对留档（CC001／CC002／CC003／CC008／CC013／CC018／CC023／CC028／CC033／CC038／CC043／CC045）
 docs/index.html           入口（生成物）
 docs/p/CCxxx.html         逐课阅读页（生成物）
 docs/llms.txt             站点索引（生成物）
@@ -84,8 +88,8 @@ docs/llms.txt             站点索引（生成物）
 
 ## 六、进度与边界
 
-- 已成 **45 课（卷一《离骚经》全篇，17 卷规划内）**；`count=45`，`volumes[0]` 记「卷一全篇已成（样张通释）」，其余 16 卷仍「规划」。，其余卷目为规划、不得冒充成稿。
-- 每次开课前做核对：留档 `AUDIT-CC001.md`（六路，修 3 处）、`AUDIT-CC002.md`（修 pager 硬编码）、`AUDIT-CC003.md`／`AUDIT-CC008.md`／`AUDIT-CC013.md`／`AUDIT-CC018.md`／`AUDIT-CC023.md`／`AUDIT-CC028.md`／`AUDIT-CC033.md`／`AUDIT-CC038.md`／`AUDIT-CC043.md`（零残留硬编码；末批定准「乱曰」归课方式）；验收 678/678 PASS。
+- 已成 **48 课（卷一《离骚经》全篇 45 课 + 卷二《九歌》前三篇 3 课，17 卷规划内）**；`count=48`，`volumes[0]` 记「卷一全篇已成」、`volumes[1]` 记「样张：CC046–CC048 已成（前三篇 / 十一篇规划）」，其余 15 卷仍「规划」。，其余卷目为规划、不得冒充成稿。
+- 每次开课前做核对：留档 `AUDIT-CC001.md`（六路，修 3 处）、`AUDIT-CC002.md`（修 pager 硬编码）、`AUDIT-CC003.md`／`AUDIT-CC008.md`／`AUDIT-CC013.md`／`AUDIT-CC018.md`／`AUDIT-CC023.md`／`AUDIT-CC028.md`／`AUDIT-CC033.md`／`AUDIT-CC038.md`／`AUDIT-CC043.md`（零残留硬编码；末批定准「乱曰」归课方式）／`AUDIT-CC045.md`（卷二开卷核对；定准「一课一篇·每含兮之句一行【经】」口径）；验收 723/723 PASS。
 - 本库**未注册进总站 `runze-daokedao/tools/sync_catalog.py` 的 `ONLINE_REPOS`**，因此不进 `ALL-BOOKS.md` 在线书库表；全书成稿后再注册。
 - 参考图为 AI 设定图与工程示意图的系列惯例不适用于经部；本库只依底本与注疏，课中历法推算、异文、名物训释有争议者一律入「存疑」，不取一家为定论。
 - 安装包只走 Release，APK 不入库、不经 Pages 分发；本样张阶段**不出包**。
