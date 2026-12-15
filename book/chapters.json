@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.26.0",
+  "version": "0.27.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 85,
-  "pages": 85,
+  "count": 88,
+  "pages": 88,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC085 已成（《惜诵》前三段落 / 卷四未完；四联八句一课，每联一行【经】）"
+      "status": "样张：CC083–CC088 已成（《惜诵》前六段落 / 卷四未完；四联八句一课，每联一行【经】）"
     },
     {
       "v": 5,
@@ -1194,6 +1194,45 @@
       "page": "p/CC085.html",
       "fig": "CC085.svg",
       "notes": "notes/CC085.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC086",
+      "order": 86,
+      "vol": "卷四 九章",
+      "title": "九章·惜诵第四章：莫我忠与巅越",
+      "file": "CC086-惜诵莫我忠与巅越.md",
+      "page": "p/CC086.html",
+      "fig": "CC086.svg",
+      "notes": "notes/CC086.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC087",
+      "order": 87,
+      "vol": "卷四 九章",
+      "title": "九章·惜诵第五章：陈志无路",
+      "file": "CC087-惜诵陈志无路.md",
+      "page": "p/CC087.html",
+      "fig": "CC087.svg",
+      "notes": "notes/CC087.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC088",
+      "order": 88,
+      "vol": "卷四 九章",
+      "title": "九章·惜诵第六章：梦登天与厉神占",
+      "file": "CC088-惜诵梦登天与厉神占.md",
+      "page": "p/CC088.html",
+      "fig": "CC088.svg",
+      "notes": "notes/CC088.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
