@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 18,
-  "pages": 18,
+  "count": 23,
+  "pages": 23,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC018 已成（卷一前十八段落）"
+      "status": "样张：CC001–CC023 已成（卷一前二十三段落）"
     },
     {
       "v": 2,
@@ -323,6 +323,71 @@
       "page": "p/CC018.html",
       "fig": "CC018.svg",
       "notes": "notes/CC018.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC019",
+      "order": 19,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第十九章：汤禹与皇天",
+      "file": "CC019-汤禹与皇天.md",
+      "page": "p/CC019.html",
+      "fig": "CC019.svg",
+      "notes": "notes/CC019.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC020",
+      "order": 20,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十章：非义勿用",
+      "file": "CC020-非义勿用.md",
+      "page": "p/CC020.html",
+      "fig": "CC020.svg",
+      "notes": "notes/CC020.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC021",
+      "order": 21,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十一章：陈辞得中正",
+      "file": "CC021-陈辞得中正.md",
+      "page": "p/CC021.html",
+      "fig": "CC021.svg",
+      "notes": "notes/CC021.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC022",
+      "order": 22,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十二章：驷虬上征",
+      "file": "CC022-驷虬上征.md",
+      "page": "p/CC022.html",
+      "fig": "CC022.svg",
+      "notes": "notes/CC022.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC023",
+      "order": 23,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十三章：上下求索",
+      "file": "CC023-上下求索.md",
+      "page": "p/CC023.html",
+      "fig": "CC023.svg",
+      "notes": "notes/CC023.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
