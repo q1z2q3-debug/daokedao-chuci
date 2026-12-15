@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.10.0",
+  "version": "0.11.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 38,
-  "pages": 38,
+  "count": 43,
+  "pages": 43,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC038 已成（卷一前三十八段落）"
+      "status": "样张：CC001–CC043 已成（卷一前四十三段落）"
     },
     {
       "v": 2,
@@ -583,6 +583,71 @@
       "page": "p/CC038.html",
       "fig": "CC038.svg",
       "notes": "notes/CC038.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC039",
+      "order": 39,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十九章：兹佩可贵",
+      "file": "CC039-兹佩可贵.md",
+      "page": "p/CC039.html",
+      "fig": "CC039.svg",
+      "notes": "notes/CC039.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC040",
+      "order": 40,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第四十章：历吉日乎吾将行",
+      "file": "CC040-历吉日乎吾将行.md",
+      "page": "p/CC040.html",
+      "fig": "CC040.svg",
+      "notes": "notes/CC040.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC041",
+      "order": 41,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第四十一章：飞龙与远逝",
+      "file": "CC041-飞龙与远逝.md",
+      "page": "p/CC041.html",
+      "fig": "CC041.svg",
+      "notes": "notes/CC041.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC042",
+      "order": 42,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第四十二章：天津与西极",
+      "file": "CC042-天津与西极.md",
+      "page": "p/CC042.html",
+      "fig": "CC042.svg",
+      "notes": "notes/CC042.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC043",
+      "order": 43,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第四十三章：千乘与八龙",
+      "file": "CC043-千乘与八龙.md",
+      "page": "p/CC043.html",
+      "fig": "CC043.svg",
+      "notes": "notes/CC043.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
