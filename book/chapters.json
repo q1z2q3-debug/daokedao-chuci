@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.22.0",
+  "version": "0.23.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 73,
-  "pages": 73,
+  "count": 76,
+  "pages": 76,
   "volumes": [
     {
       "v": 1,
@@ -19,7 +19,7 @@
     {
       "v": 3,
       "title": "天问",
-      "status": "样张：CC057–CC073 已成（前十七问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
+      "status": "样张：CC057–CC076 已成（前二十问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
     },
     {
       "v": 4,
@@ -1041,6 +1041,45 @@
       "verses": 6,
       "sections": 11,
       "note_rows": 6
+    },
+    {
+      "id": "CC074",
+      "order": 74,
+      "vol": "卷三 天问",
+      "title": "天问·第十八问群：成汤东巡与重泉",
+      "file": "CC074-成汤东巡与重泉.md",
+      "page": "p/CC074.html",
+      "fig": "CC074.svg",
+      "notes": "notes/CC074.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
+    },
+    {
+      "id": "CC075",
+      "order": 75,
+      "vol": "卷三 天问",
+      "title": "天问·第十九问群：会鼂争盟与伐器",
+      "file": "CC075-会鼂争盟与伐器.md",
+      "page": "p/CC075.html",
+      "fig": "CC075.svg",
+      "notes": "notes/CC075.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC076",
+      "order": 76,
+      "vol": "卷三 天问",
+      "title": "天问·第二十问群：昭后穆王与反侧",
+      "file": "CC076-昭后穆王与反侧.md",
+      "page": "p/CC076.html",
+      "fig": "CC076.svg",
+      "notes": "notes/CC076.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
     }
   ]
 }
