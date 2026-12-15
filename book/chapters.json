@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.24.0",
+  "version": "0.25.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 79,
-  "pages": 79,
+  "count": 82,
+  "pages": 82,
   "volumes": [
     {
       "v": 1,
@@ -19,7 +19,7 @@
     {
       "v": 3,
       "title": "天问",
-      "status": "样张：CC057–CC079 已成（前二十三问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
+      "status": "卷三《天问》全篇已成（CC057–CC082 二十六问群；每一问一行【经】，王逸章句分注为界）"
     },
     {
       "v": 4,
@@ -1119,6 +1119,45 @@
       "verses": 8,
       "sections": 11,
       "note_rows": 8
+    },
+    {
+      "id": "CC080",
+      "order": 80,
+      "vol": "卷三 天问",
+      "title": "天问·第二十四问群：皇天集命与伊挚",
+      "file": "CC080-皇天集命与伊挚.md",
+      "page": "p/CC080.html",
+      "fig": "CC080.svg",
+      "notes": "notes/CC080.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC081",
+      "order": 81,
+      "vol": "卷三 天问",
+      "title": "天问·第二十五问群：中央共牧与采薇",
+      "file": "CC081-中央共牧与采薇.md",
+      "page": "p/CC081.html",
+      "fig": "CC081.svg",
+      "notes": "notes/CC081.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
+    },
+    {
+      "id": "CC082",
+      "order": 82,
+      "vol": "卷三 天问",
+      "title": "天问·第二十六问群：薄暮雷电与楚事",
+      "file": "CC082-薄暮雷电与楚事.md",
+      "page": "p/CC082.html",
+      "fig": "CC082.svg",
+      "notes": "notes/CC082.md",
+      "verses": 9,
+      "sections": 11,
+      "note_rows": 9
     }
   ]
 }
