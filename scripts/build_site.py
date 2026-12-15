@@ -57,6 +57,17 @@ footer{margin-top:30px;font-size:12px;color:var(--qing);text-align:center;line-h
 .card{border:1px solid var(--jin);padding:16px;margin:16px 0;background:#f0e9d9}
 .card a{color:var(--zhu);text-decoration:none;font-size:19px}
 .vol{font-size:14px;line-height:2;color:var(--qing)}
+.notes{margin-top:38px;border-top:2px solid var(--jin);padding-top:14px}
+.notes-h{font-size:19px;margin:0 0 6px;color:var(--zhu);font-weight:600}
+.notes-lead{font-size:12.5px;color:var(--qing);line-height:1.85;margin:0 0 18px}
+.note-row{margin:0 0 16px;padding:0 0 14px;border-bottom:1px dotted var(--jin)}
+.note-yuan{font-size:19px;line-height:1.9;letter-spacing:.03em;color:var(--ink)}
+.note-yuan .tag{color:var(--zhu);background:#f2e0dc}
+.note-body{margin-top:5px;padding-left:14px;border-left:2px solid #ddd0b4;
+ font-size:13px;line-height:1.85;color:#5a534a}
+.note-body p{margin:3px 0}
+.note-body b{font-weight:600;color:var(--qing);margin-right:6px;font-size:12px}
+.note-xiao{font-size:13px}
 """
 
 def parse_md(path: Path):
@@ -104,7 +115,41 @@ def render_paras(paras):
         out.append(f'<p class="{cls}">{inline(p)}</p>')
     return "\n".join(out)
 
-def page(fm, title, lead, secs, chapters, idx):
+def parse_notes(path: Path):
+    """解析 book/notes/CCxxx.md → (凡例段, [(num, 原文, 释文, 小注, 校记), ...])"""
+    text = path.read_text(encoding="utf-8")
+    body = re.sub(r"^---\n.*?\n---\n", "", text, count=1, flags=re.S)
+    fanli = ""
+    m = re.search(r"^## 凡例$([\s\S]*?)(?=^## |\Z)", body, re.M)
+    if m:
+        fanli = " ".join(x.strip().removeprefix("【训】") for x in m.group(1).splitlines() if x.strip())
+    rows = []
+    for seg in re.finditer(r"^### (句[一二三四五六七八九十百]+)$([\s\S]*?)(?=^### |\Z)", body, re.M):
+        blk = seg.group(2)
+        get = lambda k: (re.search(r"^【" + k + r"】(.+)$", blk, re.M).group(1).strip()
+                         if re.search(r"^【" + k + r"】(.+)$", blk, re.M) else "")
+        rows.append((seg.group(1), get("原文"), get("释文"), get("小注"), get("校记")))
+    if not rows:
+        raise ValueError(f"逐句对照为空：{path.name}")
+    for r in rows:
+        if not all(r[1:]):
+            raise ValueError(f"{path.name} {r[0]} 四行不齐：{r}")
+    return fanli, rows
+
+def notes_html(fanli, rows):
+    out = ['<section class="notes" id="notes">',
+           '<div class="notes-h">附录 · 小字注解（逐句对应）</div>',
+           f'<p class="notes-lead">{inline(fanli)}</p>']
+    for num, yuan, shi, zhu, ji in rows:
+        out.append(f'<div class="note-row"><div class="note-yuan">{inline("【经】" + yuan)}</div>')
+        out.append('<div class="note-body">')
+        for k, v in [("释文", shi), ("小注", zhu), ("校记", ji)]:
+            out.append(f'<p class="note-xiao"><b>{k}</b>{inline(v)}</p>')
+        out.append('</div></div>')
+    out.append('</section>')
+    return "\n".join(out)
+
+def page(fm, title, lead, secs, chapters, idx, notes=""):
     cid = fm["id"]
     toc = " ".join(f'<a href="#s{i}">{html.escape(s[0])}</a>' for i, s in enumerate(secs))
     body = []
@@ -130,6 +175,7 @@ def page(fm, title, lead, secs, chapters, idx):
 <nav class="toc">{toc}</nav>
 {chr(10).join(body)}
 <div class="fig">{svg_html}</div>
+{notes}
 <div class="pager"><span>{pl}</span><span>{nl}</span></div>
 <footer>底本 王逸《楚辞章句》 · 参校 洪兴祖《楚辞补注》<br>
 正文 CC BY-NC-SA 4.0 · 经文属公有领域 · 本页由 scripts/build_site.py 生成，不手改<br>
@@ -154,6 +200,8 @@ def index(chapters, catalog, version):
 <blockquote>底本王逸《楚辞章句》十七卷，参校洪兴祖《楚辞补注》。十一节同构、四层分离【经】【训】【辞】【境】；经文一字不改，通释只在辞、境两层。</blockquote>
 <div class="card"><a href="{c['page']}">第一篇事例 · {html.escape(c['id'])}　{html.escape(c['title'])}</a>
 <div class="sub">八句课文 · 十一节全备 · 少儿／成人双卡 · 手写 SVG 义理图一幅</div></div>
+<div class="card"><a href="{c['page']}#notes">小字附录注解 · {html.escape(c['id'])}</a>
+<div class="sub">原文大字逐句列上，释文／小注／校记小字列下，{c['note_rows']} 句逐句对应 · 经文一字不改，注不回灌</div></div>
 <h2>十七卷规划</h2>
 {chr(10).join(rows)}
 <h2>两条规矩</h2>
@@ -175,24 +223,33 @@ def main():
         fm, title, lead, secs = parse_md(BOOK / c["file"])
         names = [s[0] for s in secs]
         assert names == SECTIONS, f"{c['id']} 十一节次序不符：{names}"
-        (PAGES / f"{fm['id']}.html").write_text(page(fm, title, lead, secs, chapters, len(parsed)), encoding="utf-8")
-        parsed.append((fm, secs))
+        note_path = BOOK / c["notes"]
+        fanli, nrows = parse_notes(note_path)
+        # 附录逐句原文合拢后，须与课稿【经】层逐字相同（不加不减不改）
+        jing_paras = [p.removeprefix("【经】") for _, ps in secs for p in ps if p.startswith("【经】")]
+        joined = "".join(r[1] for r in nrows)
+        assert joined == "".join(jing_paras), f"{c['id']} 附录原文合拢与经文不符\n{joined}\n{jing_paras}"
+        assert len(nrows) == c["note_rows"], f"{c['id']} 附录句数与 chapters.json 不符"
+        nh = notes_html(fanli, nrows)
+        (PAGES / f"{fm['id']}.html").write_text(page(fm, title, lead, secs, chapters, len(parsed), nh), encoding="utf-8")
+        parsed.append((fm, secs, nrows))
     (DOCS / "index.html").write_text(index(chapters, catalog, version), encoding="utf-8")
     lines = ["# 润泽说 道可道之楚辞", "", f"版本: {version}（样张阶段）",
              "底本: 王逸《楚辞章句》十七卷；参校: 洪兴祖《楚辞补注》",
              "体例: 十一节同构 / 四层分离【经】【训】【辞】【境】 / 辞三判 / 从名入不从志入 / 本音非叶", ""]
     for c in chapters:
-        lines.append(f"- {c['id']} {c['title']} ({c['vol']}, {c['sections']} 节, 页 {c['page']})")
-    lines += ["", "许可: 正文 CC BY-NC-SA 4.0；经文属公有领域；构建代码 MIT", ""]
+        lines.append(f"- {c['id']} {c['title']} ({c['vol']}, {c['sections']} 节, 页 {c['page']}, 小字附录 {c['notes']} {c['note_rows']} 句)")
+    lines += ["", "附录: 每篇原文对应小字注解（原文大字／释文·小注·校记小字），注不回灌经文",
+              "许可: 正文 CC BY-NC-SA 4.0；经文属公有领域；构建代码 MIT", ""]
     (DOCS / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
     print(f"BUILD OK · {len(chapters)} 课 · 每课 {len(SECTIONS)} 节 · version {version}")
-    for fm, secs in parsed:
+    for fm, secs, nrows in parsed:
         tags = {t: 0 for t in "经训辞境"}
         for _, ps in secs:
             for p in ps:
                 if p.startswith("【") and p[1] in tags:
                     tags[p[1]] += 1
-        print(f"  {fm['id']} {fm['title']} · 段落 {sum(len(p) for _, p in secs)} · 四层 {tags}")
+        print(f"  {fm['id']} {fm['title']} · 段落 {sum(len(p) for _, p in secs)} · 四层 {tags} · 小字附录 {len(nrows)} 句")
 
 if __name__ == "__main__":
     main()

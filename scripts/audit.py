@@ -73,6 +73,23 @@ check("页面十一节 h2", h2 == SECTIONS, f"{len(h2)} 节")
 check("SVG 内联且四层分色", "<svg" in htmlp and 'class="l-jing"' in htmlp and
       'class="l-xun"' in htmlp and 'class="l-ci"' in htmlp and 'class="l-jing2"' in htmlp, "")
 
+# —— 小字附录注解（v0.1.1 新增）——
+notes = (BOOK / "notes/CC001.md").read_text(encoding="utf-8")
+nrows = re.findall(r"^### (句[^\n]+)$([\s\S]*?)(?=^### |\Z)", notes, re.M)
+yuan = "".join(re.search(r"^【原文】(.+)$", b, re.M).group(1).strip() for _, b in nrows)
+jing_all = "".join(p.removeprefix("【经】") for p in jing.splitlines() if p.strip().startswith("【经】"))
+check("附录逐句原文合拢＝经文（逐字）", yuan == jing_all and len(nrows) == 8,
+      f"{len(nrows)} 句 / {len(yuan)} 字")
+triple = all(all(re.search(r"^【" + k + r"】\S", b, re.M) for k in ["释文", "小注", "校记"]) for _, b in nrows)
+check("每句释文／小注／校记三行齐备", triple, f"{len(nrows)} 句 ×3")
+expanded = (htmlp.count('class="note-row"') == 8 and 'class="notes" id="notes"' in htmlp
+            and 'class="note-body"' in htmlp and 'display:none' not in htmlp and 'hidden' not in htmlp
+            and '<p class="notes-lead">' in htmlp)
+check("页面小字块存在且默认展开", expanded, "8 行 · 无折叠/隐藏")
+cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+check("附录版本与全库同号", f"version: {ver}" in notes and f"version: {ver}" in cff and
+      f'"version": "{ver}"' in (BOOK / "chapters.json").read_text(encoding="utf-8"), ver)
+
 ok = all(r[1] for r in results)
 for n, v, note in results:
     print(f"{'PASS' if v else 'FAIL'}  {n}" + (f"  · {note}" if note else ""))
