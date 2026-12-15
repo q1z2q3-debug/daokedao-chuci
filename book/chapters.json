@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 3,
-  "pages": 3,
+  "count": 8,
+  "pages": 8,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC003 已成（卷一前三段落）"
+      "status": "样张：CC001–CC008 已成（卷一前八段落）"
     },
     {
       "v": 2,
@@ -128,6 +128,71 @@
       "page": "p/CC003.html",
       "fig": "CC003.svg",
       "notes": "notes/CC003.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC004",
+      "order": 4,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第4章：三后与捷径",
+      "file": "CC004-三后与捷径.md",
+      "page": "p/CC004.html",
+      "fig": "CC004.svg",
+      "notes": "notes/CC004.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC005",
+      "order": 5,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第5章：党人与皇舆",
+      "file": "CC005-党人与皇舆.md",
+      "page": "p/CC005.html",
+      "fig": "CC005.svg",
+      "notes": "notes/CC005.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC006",
+      "order": 6,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第6章：九畹与峻茂",
+      "file": "CC006-九畹与峻茂.md",
+      "page": "p/CC006.html",
+      "fig": "CC006.svg",
+      "notes": "notes/CC006.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC007",
+      "order": 7,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第7章：修名与落英",
+      "file": "CC007-修名与落英.md",
+      "page": "p/CC007.html",
+      "fig": "CC007.svg",
+      "notes": "notes/CC007.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC008",
+      "order": 8,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第8章：前修与太息",
+      "file": "CC008-前修与太息.md",
+      "page": "p/CC008.html",
+      "fig": "CC008.svg",
+      "notes": "notes/CC008.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
