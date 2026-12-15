@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 56,
-  "pages": 56,
+  "count": 59,
+  "pages": 59,
   "volumes": [
     {
       "v": 1,
@@ -19,7 +19,7 @@
     {
       "v": 3,
       "title": "天问",
-      "status": "规划"
+      "status": "样张：CC057–CC059 已成（前三问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
     },
     {
       "v": 4,
@@ -820,6 +820,45 @@
       "verses": 5,
       "sections": 11,
       "note_rows": 5
+    },
+    {
+      "id": "CC057",
+      "order": 57,
+      "vol": "卷三 天问",
+      "title": "天问·第一问群：遂古与明暗",
+      "file": "CC057-遂古与明暗.md",
+      "page": "p/CC057.html",
+      "fig": "CC057.svg",
+      "notes": "notes/CC057.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
+    },
+    {
+      "id": "CC058",
+      "order": 58,
+      "vol": "卷三 天问",
+      "title": "天问·第二问群：圜天与九重",
+      "file": "CC058-圜天与九重.md",
+      "page": "p/CC058.html",
+      "fig": "CC058.svg",
+      "notes": "notes/CC058.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC059",
+      "order": 59,
+      "vol": "卷三 天问",
+      "title": "天问·第三问群：日月与神怪",
+      "file": "CC059-日月与神怪.md",
+      "page": "p/CC059.html",
+      "fig": "CC059.svg",
+      "notes": "notes/CC059.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
     }
   ]
 }
