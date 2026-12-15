@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 28,
-  "pages": 28,
+  "count": 33,
+  "pages": 33,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC028 已成（卷一前二十八段落）"
+      "status": "样张：CC001–CC033 已成（卷一前三十三段落）"
     },
     {
       "v": 2,
@@ -453,6 +453,71 @@
       "page": "p/CC028.html",
       "fig": "CC028.svg",
       "notes": "notes/CC028.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC029",
+      "order": 29,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十九章：雄鸠与凤皇",
+      "file": "CC029-雄鸠与凤皇.md",
+      "page": "p/CC029.html",
+      "fig": "CC029.svg",
+      "notes": "notes/CC029.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC030",
+      "order": 30,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十章：二姚与哲王",
+      "file": "CC030-二姚与哲王.md",
+      "page": "p/CC030.html",
+      "fig": "CC030.svg",
+      "notes": "notes/CC030.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC031",
+      "order": 31,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十一章：索茅命占",
+      "file": "CC031-索茅命占.md",
+      "page": "p/CC031.html",
+      "fig": "CC031.svg",
+      "notes": "notes/CC031.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC032",
+      "order": 32,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十二章：勉远逝与党人",
+      "file": "CC032-勉远逝与党人.md",
+      "page": "p/CC032.html",
+      "fig": "CC032.svg",
+      "notes": "notes/CC032.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC033",
+      "order": 33,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十三章：艾兰珵椒",
+      "file": "CC033-艾兰珵椒.md",
+      "page": "p/CC033.html",
+      "fig": "CC033.svg",
+      "notes": "notes/CC033.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
