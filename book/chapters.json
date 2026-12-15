@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.14.0",
+  "version": "0.15.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 51,
-  "pages": 51,
+  "count": 54,
+  "pages": 54,
   "volumes": [
     {
       "v": 1,
@@ -14,7 +14,7 @@
     {
       "v": 2,
       "title": "九歌",
-      "status": "样张：CC046–CC051 已成（前六篇 / 十一篇规划；每含兮之句一行【经】）"
+      "status": "样张：CC046–CC054 已成（前九篇 / 十一篇规划；每含兮之句一行【经】）"
     },
     {
       "v": 3,
@@ -755,6 +755,45 @@
       "verses": 26,
       "sections": 11,
       "note_rows": 26
+    },
+    {
+      "id": "CC052",
+      "order": 52,
+      "vol": "卷二 九歌",
+      "title": "九歌·第七篇：东君",
+      "file": "CC052-东君.md",
+      "page": "p/CC052.html",
+      "fig": "CC052.svg",
+      "notes": "notes/CC052.md",
+      "verses": 24,
+      "sections": 11,
+      "note_rows": 24
+    },
+    {
+      "id": "CC053",
+      "order": 53,
+      "vol": "卷二 九歌",
+      "title": "九歌·第八篇：河伯",
+      "file": "CC053-河伯.md",
+      "page": "p/CC053.html",
+      "fig": "CC053.svg",
+      "notes": "notes/CC053.md",
+      "verses": 18,
+      "sections": 11,
+      "note_rows": 18
+    },
+    {
+      "id": "CC054",
+      "order": 54,
+      "vol": "卷二 九歌",
+      "title": "九歌·第九篇：山鬼",
+      "file": "CC054-山鬼.md",
+      "page": "p/CC054.html",
+      "fig": "CC054.svg",
+      "notes": "notes/CC054.md",
+      "verses": 27,
+      "sections": 11,
+      "note_rows": 27
     }
   ]
 }
