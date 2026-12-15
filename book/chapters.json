@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 23,
-  "pages": 23,
+  "count": 28,
+  "pages": 28,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC023 已成（卷一前二十三段落）"
+      "status": "样张：CC001–CC028 已成（卷一前二十八段落）"
     },
     {
       "v": 2,
@@ -388,6 +388,71 @@
       "page": "p/CC023.html",
       "fig": "CC023.svg",
       "notes": "notes/CC023.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC024",
+      "order": 24,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十四章：仪仗与云霓",
+      "file": "CC024-仪仗与云霓.md",
+      "page": "p/CC024.html",
+      "fig": "CC024.svg",
+      "notes": "notes/CC024.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC025",
+      "order": 25,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十五章：帝阍与白水",
+      "file": "CC025-帝阍与白水.md",
+      "page": "p/CC025.html",
+      "fig": "CC025.svg",
+      "notes": "notes/CC025.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC026",
+      "order": 26,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十六章：高丘无女",
+      "file": "CC026-高丘无女.md",
+      "page": "p/CC026.html",
+      "fig": "CC026.svg",
+      "notes": "notes/CC026.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC027",
+      "order": 27,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十七章：纬繣难迁",
+      "file": "CC027-纬繣难迁.md",
+      "page": "p/CC027.html",
+      "fig": "CC027.svg",
+      "notes": "notes/CC027.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC028",
+      "order": 28,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第二十八章：改求与鸩媒",
+      "file": "CC028-改求与鸩媒.md",
+      "page": "p/CC028.html",
+      "fig": "CC028.svg",
+      "notes": "notes/CC028.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
