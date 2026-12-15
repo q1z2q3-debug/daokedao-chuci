@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.17.0",
+  "version": "0.18.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 59,
-  "pages": 59,
+  "count": 62,
+  "pages": 62,
   "volumes": [
     {
       "v": 1,
@@ -19,7 +19,7 @@
     {
       "v": 3,
       "title": "天问",
-      "status": "样张：CC057–CC059 已成（前三问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
+      "status": "样张：CC057–CC062 已成（前六问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
     },
     {
       "v": 4,
@@ -859,6 +859,45 @@
       "verses": 8,
       "sections": 11,
       "note_rows": 8
+    },
+    {
+      "id": "CC060",
+      "order": 60,
+      "vol": "卷三 天问",
+      "title": "天问·第四问群：鲧之举与刑",
+      "file": "CC060-鲧之举与刑.md",
+      "page": "p/CC060.html",
+      "fig": "CC060.svg",
+      "notes": "notes/CC060.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC061",
+      "order": 61,
+      "vol": "卷三 天问",
+      "title": "天问·第五问群：洪泉与东流",
+      "file": "CC061-洪泉与东流.md",
+      "page": "p/CC061.html",
+      "fig": "CC061.svg",
+      "notes": "notes/CC061.md",
+      "verses": 7,
+      "sections": 11,
+      "note_rows": 7
+    },
+    {
+      "id": "CC062",
+      "order": 62,
+      "vol": "卷三 天问",
+      "title": "天问·第六问群：地望与昆仑",
+      "file": "CC062-地望与昆仑.md",
+      "page": "p/CC062.html",
+      "fig": "CC062.svg",
+      "notes": "notes/CC062.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
     }
   ]
 }
