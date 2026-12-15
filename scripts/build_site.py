@@ -161,7 +161,7 @@ def page(fm, title, lead, secs, chapters, idx, notes=""):
     prev = chapters[idx - 1] if idx > 0 else None
     nxt = chapters[idx + 1] if idx + 1 < len(chapters) else None
     pl = f'<a href="{prev["page"]}">← 上一篇 {prev["id"]}</a>' if prev else '<span>已是最前</span>'
-    nl = f'<a href="{nxt["page"]}">下一课 {nxt["id"]} →</a>' if nxt else '<span>下一课：卷一第三段落（待成）</span>'
+    nl = f'<a href="{nxt["page"]}">下一课 {nxt["id"]} →</a>' if nxt else '<span>后续课次（待成）</span>'
     return f"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">

@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 2,
-  "pages": 2,
+  "count": 3,
+  "pages": 3,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC002 已成（卷一前二段落）"
+      "status": "样张：CC001–CC003 已成（卷一前三段落）"
     },
     {
       "v": 2,
@@ -115,6 +115,19 @@
       "page": "p/CC002.html",
       "fig": "CC002.svg",
       "notes": "notes/CC002.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC003",
+      "order": 3,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三章：时序与先路",
+      "file": "CC003-时序与先路.md",
+      "page": "p/CC003.html",
+      "fig": "CC003.svg",
+      "notes": "notes/CC003.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
