@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.15.0",
+  "version": "0.16.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 54,
-  "pages": 54,
+  "count": 56,
+  "pages": 56,
   "volumes": [
     {
       "v": 1,
@@ -14,7 +14,7 @@
     {
       "v": 2,
       "title": "九歌",
-      "status": "样张：CC046–CC054 已成（前九篇 / 十一篇规划；每含兮之句一行【经】）"
+      "status": "卷二全篇已成（样张通释，CC046–CC056；每含兮之句一行【经】）"
     },
     {
       "v": 3,
@@ -794,6 +794,32 @@
       "verses": 27,
       "sections": 11,
       "note_rows": 27
+    },
+    {
+      "id": "CC055",
+      "order": 55,
+      "vol": "卷二 九歌",
+      "title": "九歌·第十篇：国殇",
+      "file": "CC055-国殇.md",
+      "page": "p/CC055.html",
+      "fig": "CC055.svg",
+      "notes": "notes/CC055.md",
+      "verses": 18,
+      "sections": 11,
+      "note_rows": 18
+    },
+    {
+      "id": "CC056",
+      "order": 56,
+      "vol": "卷二 九歌",
+      "title": "九歌·第十一篇：礼魂",
+      "file": "CC056-礼魂.md",
+      "page": "p/CC056.html",
+      "fig": "CC056.svg",
+      "notes": "notes/CC056.md",
+      "verses": 5,
+      "sections": 11,
+      "note_rows": 5
     }
   ]
 }
