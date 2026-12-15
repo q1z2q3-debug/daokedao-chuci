@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.18.0",
+  "version": "0.19.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 62,
-  "pages": 62,
+  "count": 64,
+  "pages": 64,
   "volumes": [
     {
       "v": 1,
@@ -19,7 +19,7 @@
     {
       "v": 3,
       "title": "天问",
-      "status": "样张：CC057–CC062 已成（前六问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
+      "status": "样张：CC057–CC064 已成（前八问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
     },
     {
       "v": 4,
@@ -898,6 +898,32 @@
       "verses": 6,
       "sections": 11,
       "note_rows": 6
+    },
+    {
+      "id": "CC063",
+      "order": 63,
+      "vol": "卷三 天问",
+      "title": "天问·第七问群：烛龙与石林",
+      "file": "CC063-烛龙与石林.md",
+      "page": "p/CC063.html",
+      "fig": "CC063.svg",
+      "notes": "notes/CC063.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
+    },
+    {
+      "id": "CC064",
+      "order": 64,
+      "vol": "卷三 天问",
+      "title": "天问·第八问群：不死与解羽",
+      "file": "CC064-不死与解羽.md",
+      "page": "p/CC064.html",
+      "fig": "CC064.svg",
+      "notes": "notes/CC064.md",
+      "verses": 7,
+      "sections": 11,
+      "note_rows": 7
     }
   ]
 }
