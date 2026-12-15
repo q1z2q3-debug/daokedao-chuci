@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 33,
-  "pages": 33,
+  "count": 38,
+  "pages": 38,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC033 已成（卷一前三十三段落）"
+      "status": "样张：CC001–CC038 已成（卷一前三十八段落）"
     },
     {
       "v": 2,
@@ -518,6 +518,71 @@
       "page": "p/CC033.html",
       "fig": "CC033.svg",
       "notes": "notes/CC033.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC034",
+      "order": 34,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十四章：巫咸夕降",
+      "file": "CC034-巫咸夕降.md",
+      "page": "p/CC034.html",
+      "fig": "CC034.svg",
+      "notes": "notes/CC034.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC035",
+      "order": 35,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十五章：榘矱与行媒",
+      "file": "CC035-榘矱与行媒.md",
+      "page": "p/CC035.html",
+      "fig": "CC035.svg",
+      "notes": "notes/CC035.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC036",
+      "order": 36,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十六章：年岁未晏",
+      "file": "CC036-年岁未晏.md",
+      "page": "p/CC036.html",
+      "fig": "CC036.svg",
+      "notes": "notes/CC036.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC037",
+      "order": 37,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十七章：兰芷变茅",
+      "file": "CC037-兰芷变茅.md",
+      "page": "p/CC037.html",
+      "fig": "CC037.svg",
+      "notes": "notes/CC037.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC038",
+      "order": 38,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第三十八章：委美从俗",
+      "file": "CC038-委美从俗.md",
+      "page": "p/CC038.html",
+      "fig": "CC038.svg",
+      "notes": "notes/CC038.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
