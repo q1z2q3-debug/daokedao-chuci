@@ -161,7 +161,7 @@ def page(fm, title, lead, secs, chapters, idx, notes=""):
     prev = chapters[idx - 1] if idx > 0 else None
     nxt = chapters[idx + 1] if idx + 1 < len(chapters) else None
     pl = f'<a href="{prev["page"]}">← 上一篇 {prev["id"]}</a>' if prev else '<span>已是最前</span>'
-    nl = f'<a href="{nxt["page"]}">下一篇 {nxt["id"]} →</a>' if nxt else '<span>下一篇：卷一第二课（待成）</span>'
+    nl = f'<a href="{nxt["page"]}">下一课 {nxt["id"]} →</a>' if nxt else '<span>下一课：卷一第三段落（待成）</span>'
     return f"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -187,7 +187,13 @@ def index(chapters, catalog, version):
     rows = []
     for v in catalog["volumes"]:
         rows.append(f'<div class="vol">卷{v["v"]:02d}　{html.escape(v["title"])}　—　{html.escape(v["status"])}</div>')
-    c = chapters[0]
+    cards = []
+    for i, c in enumerate(chapters):
+        cards.append(f'<div class="card"><a href="{c["page"]}">第 {i+1} 课 · {html.escape(c["id"])}　{html.escape(c["title"])}</a>'
+                     f'<div class="sub">{c["verses"]} 句课文 · 十一节全备 · 少儿／成人双卡 · 手写 SVG 义理图一幅</div></div>')
+        cards.append(f'<div class="card"><a href="{c["page"]}#notes">小字附录注解 · {html.escape(c["id"])}</a>'
+                     f'<div class="sub">原文大字逐句列上，释文／小注／校记小字列下，{c["note_rows"]} 句逐句对应 · 经文一字不改，注不回灌</div></div>')
+    cards_html = "\n".join(cards)
     return f"""<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -196,12 +202,9 @@ def index(chapters, catalog, version):
 <style>{CSS}</style></head><body><div class="wrap">
 <header><div class="kicker">润泽说 · 道可道 · 唯有收录一部</div>
 <h1>润泽说 道可道之楚辞</h1>
-<div class="sub">风骚两源，缺其一，则补其一 · v{html.escape(version)} 样张阶段</div></header>
+<div class="sub">风骚两源，缺其一，则补其一 · v{html.escape(version)} 样张阶段 · 已成 {catalog['count']} 课</div></header>
 <blockquote>底本王逸《楚辞章句》十七卷，参校洪兴祖《楚辞补注》。十一节同构、四层分离【经】【训】【辞】【境】；经文一字不改，通释只在辞、境两层。</blockquote>
-<div class="card"><a href="{c['page']}">第一篇事例 · {html.escape(c['id'])}　{html.escape(c['title'])}</a>
-<div class="sub">八句课文 · 十一节全备 · 少儿／成人双卡 · 手写 SVG 义理图一幅</div></div>
-<div class="card"><a href="{c['page']}#notes">小字附录注解 · {html.escape(c['id'])}</a>
-<div class="sub">原文大字逐句列上，释文／小注／校记小字列下，{c['note_rows']} 句逐句对应 · 经文一字不改，注不回灌</div></div>
+{cards_html}
 <h2>十七卷规划</h2>
 {chr(10).join(rows)}
 <h2>两条规矩</h2>
