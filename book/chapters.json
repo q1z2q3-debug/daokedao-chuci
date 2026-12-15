@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.21.0",
+  "version": "0.22.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 70,
-  "pages": 70,
+  "count": 73,
+  "pages": 73,
   "volumes": [
     {
       "v": 1,
@@ -19,7 +19,7 @@
     {
       "v": 3,
       "title": "天问",
-      "status": "样张：CC057–CC070 已成（前十四问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
+      "status": "样张：CC057–CC073 已成（前十七问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
     },
     {
       "v": 4,
@@ -1002,6 +1002,45 @@
       "verses": 8,
       "sections": 11,
       "note_rows": 8
+    },
+    {
+      "id": "CC071",
+      "order": 71,
+      "vol": "卷三 天问",
+      "title": "天问·第十五问群：舜象与伊挚",
+      "file": "CC071-舜象与伊挚.md",
+      "page": "p/CC071.html",
+      "fig": "CC071.svg",
+      "notes": "notes/CC071.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC072",
+      "order": 72,
+      "vol": "卷三 天问",
+      "title": "天问·第十六问群：简狄与王亥",
+      "file": "CC072-简狄与王亥.md",
+      "page": "p/CC072.html",
+      "fig": "CC072.svg",
+      "notes": "notes/CC072.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC073",
+      "order": 73,
+      "vol": "卷三 天问",
+      "title": "天问·第十七问群：王恒与逢长",
+      "file": "CC073-王恒与逢长.md",
+      "page": "p/CC073.html",
+      "fig": "CC073.svg",
+      "notes": "notes/CC073.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
     }
   ]
 }
