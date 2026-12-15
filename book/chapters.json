@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 67,
-  "pages": 67,
+  "count": 70,
+  "pages": 70,
   "volumes": [
     {
       "v": 1,
@@ -19,7 +19,7 @@
     {
       "v": 3,
       "title": "天问",
-      "status": "样张：CC057–CC067 已成（前十一问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
+      "status": "样张：CC057–CC070 已成（前十四问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
     },
     {
       "v": 4,
@@ -963,6 +963,45 @@
       "verses": 6,
       "sections": 11,
       "note_rows": 6
+    },
+    {
+      "id": "CC068",
+      "order": 68,
+      "vol": "卷三 天问",
+      "title": "天问·第十二问群：大鸟与风雨",
+      "file": "CC068-大鸟与风雨.md",
+      "page": "p/CC068.html",
+      "fig": "CC068.svg",
+      "notes": "notes/CC068.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
+    },
+    {
+      "id": "CC069",
+      "order": 69,
+      "vol": "卷三 天问",
+      "title": "天问·第十三问群：浇嫂与覆舟",
+      "file": "CC069-浇嫂与覆舟.md",
+      "page": "p/CC069.html",
+      "fig": "CC069.svg",
+      "notes": "notes/CC069.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
+    },
+    {
+      "id": "CC070",
+      "order": 70,
+      "vol": "卷三 天问",
+      "title": "天问·第十四问群：妹嬉与女娲",
+      "file": "CC070-妹嬉与女娲.md",
+      "page": "p/CC070.html",
+      "fig": "CC070.svg",
+      "notes": "notes/CC070.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
     }
   ]
 }
