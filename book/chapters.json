@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 43,
-  "pages": 43,
+  "count": 45,
+  "pages": 45,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC043 已成（卷一前四十三段落）"
+      "status": "卷一《离骚经》全篇已成（样张通释，CC001–CC045；CC045 为底本卒章自然短课 2 联 4 句）"
     },
     {
       "v": 2,
@@ -651,6 +651,32 @@
       "verses": 8,
       "sections": 11,
       "note_rows": 8
+    },
+    {
+      "id": "CC044",
+      "order": 44,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第四十四章：抑志与临睨",
+      "file": "CC044-抑志与临睨.md",
+      "page": "p/CC044.html",
+      "fig": "CC044.svg",
+      "notes": "notes/CC044.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC045",
+      "order": 45,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第四十五章：乱曰·已从彭咸",
+      "file": "CC045-乱曰已从彭咸.md",
+      "page": "p/CC045.html",
+      "fig": "CC045.svg",
+      "notes": "notes/CC045.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
     }
   ]
 }
