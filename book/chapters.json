@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.13.0",
+  "version": "0.14.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 48,
-  "pages": 48,
+  "count": 51,
+  "pages": 51,
   "volumes": [
     {
       "v": 1,
@@ -14,7 +14,7 @@
     {
       "v": 2,
       "title": "九歌",
-      "status": "样张：CC046–CC048 已成（前三篇 / 十一篇规划；每含兮之句一行【经】）"
+      "status": "样张：CC046–CC051 已成（前六篇 / 十一篇规划；每含兮之句一行【经】）"
     },
     {
       "v": 3,
@@ -716,6 +716,45 @@
       "verses": 38,
       "sections": 11,
       "note_rows": 38
+    },
+    {
+      "id": "CC049",
+      "order": 49,
+      "vol": "卷二 九歌",
+      "title": "九歌·第四篇：湘夫人",
+      "file": "CC049-湘夫人.md",
+      "page": "p/CC049.html",
+      "fig": "CC049.svg",
+      "notes": "notes/CC049.md",
+      "verses": 40,
+      "sections": 11,
+      "note_rows": 40
+    },
+    {
+      "id": "CC050",
+      "order": 50,
+      "vol": "卷二 九歌",
+      "title": "九歌·第五篇：大司命",
+      "file": "CC050-大司命.md",
+      "page": "p/CC050.html",
+      "fig": "CC050.svg",
+      "notes": "notes/CC050.md",
+      "verses": 28,
+      "sections": 11,
+      "note_rows": 28
+    },
+    {
+      "id": "CC051",
+      "order": 51,
+      "vol": "卷二 九歌",
+      "title": "九歌·第六篇：少司命",
+      "file": "CC051-少司命.md",
+      "page": "p/CC051.html",
+      "fig": "CC051.svg",
+      "notes": "notes/CC051.md",
+      "verses": 26,
+      "sections": 11,
+      "note_rows": 26
     }
   ]
 }
