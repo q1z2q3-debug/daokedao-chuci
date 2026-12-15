@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.25.0",
+  "version": "0.26.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 82,
-  "pages": 82,
+  "count": 85,
+  "pages": 85,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "规划"
+      "status": "样张：CC083–CC085 已成（《惜诵》前三段落 / 卷四未完；四联八句一课，每联一行【经】）"
     },
     {
       "v": 5,
@@ -1158,6 +1158,45 @@
       "verses": 9,
       "sections": 11,
       "note_rows": 9
+    },
+    {
+      "id": "CC083",
+      "order": 83,
+      "vol": "卷四 九章",
+      "title": "九章·惜诵首章：指苍天以为正",
+      "file": "CC083-惜诵指苍天以为正.md",
+      "page": "p/CC083.html",
+      "fig": "CC083.svg",
+      "notes": "notes/CC083.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC084",
+      "order": 84,
+      "vol": "卷四 九章",
+      "title": "九章·惜诵第二章：相臣莫若君",
+      "file": "CC084-惜诵相臣莫若君.md",
+      "page": "p/CC084.html",
+      "fig": "CC084.svg",
+      "notes": "notes/CC084.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC085",
+      "order": 85,
+      "vol": "卷四 九章",
+      "title": "九章·惜诵第三章：先君而后身",
+      "file": "CC085-惜诵先君而后身.md",
+      "page": "p/CC085.html",
+      "fig": "CC085.svg",
+      "notes": "notes/CC085.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
     }
   ]
 }
