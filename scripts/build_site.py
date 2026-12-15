@@ -179,7 +179,7 @@ def page(fm, title, lead, secs, chapters, idx, notes=""):
 <div class="pager"><span>{pl}</span><span>{nl}</span></div>
 <footer>底本 王逸《楚辞章句》 · 参校 洪兴祖《楚辞补注》<br>
 正文 CC BY-NC-SA 4.0 · 经文属公有领域 · 本页由 scripts/build_site.py 生成，不手改<br>
-润泽说 道可道之楚辞 v{html.escape(fm['version'])}（样张阶段：仅第一篇事例）</footer>
+润泽说 道可道之楚辞 v{html.escape(fm['version'])}（样张阶段 · 非全书）</footer>
 </div></body></html>
 """
 
