@@ -1,15 +1,15 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 8,
-  "pages": 8,
+  "count": 13,
+  "pages": 13,
   "volumes": [
     {
       "v": 1,
       "title": "离骚经",
-      "status": "样张：CC001–CC008 已成（卷一前八段落）"
+      "status": "样张：CC001–CC013 已成（卷一前十三段落）"
     },
     {
       "v": 2,
@@ -193,6 +193,71 @@
       "page": "p/CC008.html",
       "fig": "CC008.svg",
       "notes": "notes/CC008.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC009",
+      "order": 9,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第九章：九死未悔",
+      "file": "CC009-九死未悔.md",
+      "page": "p/CC009.html",
+      "fig": "CC009.svg",
+      "notes": "notes/CC009.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC010",
+      "order": 10,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第十章：时俗工巧",
+      "file": "CC010-时俗工巧.md",
+      "page": "p/CC010.html",
+      "fig": "CC010.svg",
+      "notes": "notes/CC010.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC011",
+      "order": 11,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第十一章：鸷鸟不群",
+      "file": "CC011-鸷鸟不群.md",
+      "page": "p/CC011.html",
+      "fig": "CC011.svg",
+      "notes": "notes/CC011.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC012",
+      "order": 12,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第十二章：回车复路",
+      "file": "CC012-回车复路.md",
+      "page": "p/CC012.html",
+      "fig": "CC012.svg",
+      "notes": "notes/CC012.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC013",
+      "order": 13,
+      "vol": "卷一 离骚经",
+      "title": "离骚经·第十三章：初服与信芳",
+      "file": "CC013-初服与信芳.md",
+      "page": "p/CC013.html",
+      "fig": "CC013.svg",
+      "notes": "notes/CC013.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
