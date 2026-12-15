@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.23.0",
+  "version": "0.24.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 76,
-  "pages": 76,
+  "count": 79,
+  "pages": 79,
   "volumes": [
     {
       "v": 1,
@@ -19,7 +19,7 @@
     {
       "v": 3,
       "title": "天问",
-      "status": "样张：CC057–CC076 已成（前二十问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
+      "status": "样张：CC057–CC079 已成（前二十三问群 / 卷三未完；每一问一行【经】，王逸章句分注为界）"
     },
     {
       "v": 4,
@@ -1077,6 +1077,45 @@
       "page": "p/CC076.html",
       "fig": "CC076.svg",
       "notes": "notes/CC076.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC077",
+      "order": 77,
+      "vol": "卷三 天问",
+      "title": "天问·第二十一问群：纣惑与梅伯",
+      "file": "CC077-纣惑与梅伯.md",
+      "page": "p/CC077.html",
+      "fig": "CC077.svg",
+      "notes": "notes/CC077.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
+    },
+    {
+      "id": "CC078",
+      "order": 78,
+      "vol": "卷三 天问",
+      "title": "天问·第二十二问群：后稷与伯昌",
+      "file": "CC078-后稷与伯昌.md",
+      "page": "p/CC078.html",
+      "fig": "CC078.svg",
+      "notes": "notes/CC078.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC079",
+      "order": 79,
+      "vol": "卷三 天问",
+      "title": "天问·第二十三问群：西伯与师望",
+      "file": "CC079-西伯与师望.md",
+      "page": "p/CC079.html",
+      "fig": "CC079.svg",
+      "notes": "notes/CC079.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
