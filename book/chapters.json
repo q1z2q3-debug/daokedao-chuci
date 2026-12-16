@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.39.0",
+  "version": "0.40.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 151,
-  "pages": 151,
+  "count": 156,
+  "pages": 156,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC151 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 + 《怀沙》全篇 11 课 + 《思美人》全篇 9 课 + 《惜往日》全篇 10 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
+      "status": "样张：CC083–CC156 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 + 《怀沙》全篇 11 课 + 《思美人》全篇 9 课 + 《惜往日》全篇 10 课 + 《橘颂》全篇 5 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
     },
     {
       "v": 5,
@@ -2052,6 +2052,71 @@
       "page": "p/CC151.html",
       "fig": "CC151.svg",
       "notes": "notes/CC151.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC152",
+      "order": 152,
+      "vol": "卷四 九章",
+      "title": "九章·橘颂第一章：后皇与壹志",
+      "file": "CC152-后皇与壹志.md",
+      "page": "p/CC152.html",
+      "fig": "CC152.svg",
+      "notes": "notes/CC152.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC153",
+      "order": 153,
+      "vol": "卷四 九章",
+      "title": "九章·橘颂第二章：圆果与宜修",
+      "file": "CC153-圆果与宜修.md",
+      "page": "p/CC153.html",
+      "fig": "CC153.svg",
+      "notes": "notes/CC153.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC154",
+      "order": 154,
+      "vol": "卷四 九章",
+      "title": "九章·橘颂第三章：幼志与横立",
+      "file": "CC154-幼志与横立.md",
+      "page": "p/CC154.html",
+      "fig": "CC154.svg",
+      "notes": "notes/CC154.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC155",
+      "order": 155,
+      "vol": "卷四 九章",
+      "title": "九章·橘颂第四章：闭心与有理",
+      "file": "CC155-闭心与有理.md",
+      "page": "p/CC155.html",
+      "fig": "CC155.svg",
+      "notes": "notes/CC155.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC156",
+      "order": 156,
+      "vol": "卷四 九章",
+      "title": "九章·橘颂第五章：伯夷与为像",
+      "file": "CC156-伯夷与为像.md",
+      "page": "p/CC156.html",
+      "fig": "CC156.svg",
+      "notes": "notes/CC156.md",
       "verses": 4,
       "sections": 11,
       "note_rows": 4
