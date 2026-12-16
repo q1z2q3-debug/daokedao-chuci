@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.32.0",
+  "version": "0.33.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 100,
-  "pages": 100,
+  "count": 103,
+  "pages": 103,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC100 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
+      "status": "样张：CC083–CC103 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》前三段落 3 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
     },
     {
       "v": 5,
@@ -1392,6 +1392,45 @@
       "verses": 12,
       "sections": 11,
       "note_rows": 12
+    },
+    {
+      "id": "CC101",
+      "order": 101,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第一章：皇天与东迁",
+      "file": "CC101-哀郢皇天与东迁.md",
+      "page": "p/CC101.html",
+      "fig": "CC101.svg",
+      "notes": "notes/CC101.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC102",
+      "order": 102,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第二章：发郢与龙门",
+      "file": "CC102-哀郢发郢与龙门.md",
+      "page": "p/CC102.html",
+      "fig": "CC102.svg",
+      "notes": "notes/CC102.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC103",
+      "order": 103,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第三章：婵媛与絓结",
+      "file": "CC103-哀郢婵媛与絓结.md",
+      "page": "p/CC103.html",
+      "fig": "CC103.svg",
+      "notes": "notes/CC103.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
     }
   ]
 }

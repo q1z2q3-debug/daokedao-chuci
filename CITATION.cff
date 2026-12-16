@@ -4,12 +4,12 @@ title: "润泽说 道可道之楚辞"
 authors:
   - family-names: "润泽"
     name-suffix: "博士"
-version: 0.32.0
+version: 0.33.0
 date-released: 2026-12-16
 license: CC-BY-NC-SA-4.0
 url: "https://q1z2q3-debug.github.io/daokedao-chuci/"
 repository-code: "https://github.com/q1z2q3-debug/daokedao-chuci"
-abstract: "《楚辞》通释读本样张：王逸《楚辞章句》为底本，参校洪兴祖《楚辞补注》。十一节同构、四层分离，卷一《离骚经》全篇 45 课 + 卷二《九歌》全篇 11 课 + 卷三《天问》全篇 26 课 + 卷四《九章·惜诵》全篇 11 课 + 《涉江》全篇 7 课样张通释。"
+abstract: "《楚辞》通释读本样张：王逸《楚辞章句》为底本，参校洪兴祖《楚辞补注》。十一节同构、四层分离，卷一《离骚经》全篇 45 课 + 卷二《九歌》全篇 11 课 + 卷三《天问》全篇 26 课 + 卷四《九章·惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》前三段落 3 课样张通释。"
 keywords:
   - 楚辞
   - 离骚
