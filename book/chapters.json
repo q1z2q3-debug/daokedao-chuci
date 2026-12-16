@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.37.0",
+  "version": "0.38.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 132,
-  "pages": 132,
+  "count": 141,
+  "pages": 141,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC132 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 + 《怀沙》全篇 11 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
+      "status": "样张：CC083–CC141 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 + 《怀沙》全篇 11 课 + 《思美人》全篇 9 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
     },
     {
       "v": 5,
@@ -1808,6 +1808,123 @@
       "verses": 4,
       "sections": 11,
       "note_rows": 4
+    },
+    {
+      "id": "CC133",
+      "order": 133,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第一章：思君与媒绝",
+      "file": "CC133-思君与媒绝.md",
+      "page": "p/CC133.html",
+      "fig": "CC133.svg",
+      "notes": "notes/CC133.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC134",
+      "order": 134,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第二章：浮云与玄鸟",
+      "file": "CC134-浮云与玄鸟.md",
+      "page": "p/CC134.html",
+      "fig": "CC134.svg",
+      "notes": "notes/CC134.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC135",
+      "order": 135,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第三章：冯心与前辙",
+      "file": "CC135-冯心与前辙.md",
+      "page": "p/CC135.html",
+      "fig": "CC135.svg",
+      "notes": "notes/CC135.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC136",
+      "order": 136,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第四章：更驾与纁黄",
+      "file": "CC136-更驾与纁黄.md",
+      "page": "p/CC136.html",
+      "fig": "CC136.svg",
+      "notes": "notes/CC136.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC137",
+      "order": 137,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第五章：江夏与萹薄",
+      "file": "CC137-江夏与萹薄.md",
+      "page": "p/CC137.html",
+      "fig": "CC137.svg",
+      "notes": "notes/CC137.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC138",
+      "order": 138,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第六章：交佩与芳华",
+      "file": "CC138-交佩与芳华.md",
+      "page": "p/CC138.html",
+      "fig": "CC138.svg",
+      "notes": "notes/CC138.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC139",
+      "order": 139,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第七章：远承与薜荔",
+      "file": "CC139-远承与薜荔.md",
+      "page": "p/CC139.html",
+      "fig": "CC139.svg",
+      "notes": "notes/CC139.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC140",
+      "order": 140,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第八章：登高与处幽",
+      "file": "CC140-登高与处幽.md",
+      "page": "p/CC140.html",
+      "fig": "CC140.svg",
+      "notes": "notes/CC140.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC141",
+      "order": 141,
+      "vol": "卷四 九章",
+      "title": "九章·思美人第九章：南行与彭咸",
+      "file": "CC141-南行与彭咸.md",
+      "page": "p/CC141.html",
+      "fig": "CC141.svg",
+      "notes": "notes/CC141.md",
+      "verses": 2,
+      "sections": 11,
+      "note_rows": 2
     }
   ]
 }
