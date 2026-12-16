@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.30.0",
+  "version": "0.31.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 96,
-  "pages": 96,
+  "count": 99,
+  "pages": 99,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC096 已成（《惜诵》全篇 11 课 + 《涉江》前三段落 3 课 / 卷四未完；一课四联，句数随底本自然句读）"
+      "status": "样张：CC083–CC099 已成（《惜诵》全篇 11 课 + 《涉江》正文全篇 6 课 / 卷四未完；一课四联，句数随底本自然句读）"
     },
     {
       "v": 5,
@@ -1337,6 +1337,45 @@
       "page": "p/CC096.html",
       "fig": "CC096.svg",
       "notes": "notes/CC096.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC097",
+      "order": 97,
+      "vol": "卷四 九章",
+      "title": "九章·涉江第四章：端直与溆浦深林",
+      "file": "CC097-涉江端直与溆浦深林.md",
+      "page": "p/CC097.html",
+      "fig": "CC097.svg",
+      "notes": "notes/CC097.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC098",
+      "order": 98,
+      "vol": "卷四 九章",
+      "title": "九章·涉江第五章：山中霰雪与不变",
+      "file": "CC098-涉江山中霰雪与不变.md",
+      "page": "p/CC098.html",
+      "fig": "CC098.svg",
+      "notes": "notes/CC098.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC099",
+      "order": 99,
+      "vol": "卷四 九章",
+      "title": "九章·涉江第六章：古证与董道",
+      "file": "CC099-涉江古证与董道.md",
+      "page": "p/CC099.html",
+      "fig": "CC099.svg",
+      "notes": "notes/CC099.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
