@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.35.0",
+  "version": "0.36.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 114,
-  "pages": 114,
+  "count": 121,
+  "pages": 121,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC114 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》正文 5 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
+      "status": "样张：CC083–CC121 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
     },
     {
       "v": 5,
@@ -1574,6 +1574,97 @@
       "verses": 8,
       "sections": 11,
       "note_rows": 8
+    },
+    {
+      "id": "CC115",
+      "order": 115,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第六章：少歌曰·抽怨与无正",
+      "file": "CC115-抽思少歌曰抽怨与无正.md",
+      "page": "p/CC115.html",
+      "fig": "CC115.svg",
+      "notes": "notes/CC115.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC116",
+      "order": 116,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第七章：倡曰·有鸟自南",
+      "file": "CC116-抽思倡曰有鸟自南.md",
+      "page": "p/CC116.html",
+      "fig": "CC116.svg",
+      "notes": "notes/CC116.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC117",
+      "order": 117,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第八章：北山与孟夏",
+      "file": "CC117-抽思北山与孟夏.md",
+      "page": "p/CC117.html",
+      "fig": "CC117.svg",
+      "notes": "notes/CC117.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC118",
+      "order": 118,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第九章：信直与从容",
+      "file": "CC118-抽思信直与从容.md",
+      "page": "p/CC118.html",
+      "fig": "CC118.svg",
+      "notes": "notes/CC118.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
+    },
+    {
+      "id": "CC119",
+      "order": 119,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第十章：乱曰·长濑与轸石",
+      "file": "CC119-抽思乱曰长濑与轸石.md",
+      "page": "p/CC119.html",
+      "fig": "CC119.svg",
+      "notes": "notes/CC119.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC120",
+      "order": 120,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第十一章：北姑与遥思",
+      "file": "CC120-抽思北姑与遥思.md",
+      "page": "p/CC120.html",
+      "fig": "CC120.svg",
+      "notes": "notes/CC120.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC121",
+      "order": 121,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第十二章：乱曰·作颂与谁告",
+      "file": "CC121-抽思乱曰作颂与谁告.md",
+      "page": "p/CC121.html",
+      "fig": "CC121.svg",
+      "notes": "notes/CC121.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
     }
   ]
 }
