@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.28.0",
+  "version": "0.29.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 91,
-  "pages": 91,
+  "count": 93,
+  "pages": 93,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC091 已成（《惜诵》前九段落 / 卷四未完；四联八句一课，每联一行【经】）"
+      "status": "样张：CC083–CC093 已成（《惜诵》全篇 11 课 / 卷四未完；四联八句一课，每联一行【经】）"
     },
     {
       "v": 5,
@@ -1272,6 +1272,32 @@
       "page": "p/CC091.html",
       "fig": "CC091.svg",
       "notes": "notes/CC091.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC092",
+      "order": 92,
+      "vol": "卷四 九章",
+      "title": "九章·惜诵第十章：三条出路与交痛",
+      "file": "CC092-惜诵三条出路与交痛.md",
+      "page": "p/CC092.html",
+      "fig": "CC092.svg",
+      "notes": "notes/CC092.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC093",
+      "order": 93,
+      "vol": "卷四 九章",
+      "title": "九章·惜诵第十一章：糗芳自明与远身",
+      "file": "CC093-惜诵糗芳自明与远身.md",
+      "page": "p/CC093.html",
+      "fig": "CC093.svg",
+      "notes": "notes/CC093.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
