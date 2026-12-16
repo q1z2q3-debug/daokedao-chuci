@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.34.0",
+  "version": "0.35.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 109,
-  "pages": 109,
+  "count": 114,
+  "pages": 114,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC109 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
+      "status": "样张：CC083–CC114 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》正文 5 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
     },
     {
       "v": 5,
@@ -1509,6 +1509,71 @@
       "verses": 6,
       "sections": 11,
       "note_rows": 6
+    },
+    {
+      "id": "CC110",
+      "order": 110,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第一章：忧思与回极",
+      "file": "CC110-抽思忧思与回极.md",
+      "page": "p/CC110.html",
+      "fig": "CC110.svg",
+      "notes": "notes/CC110.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC111",
+      "order": 111,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第二章：横奔与成言",
+      "file": "CC111-抽思横奔与成言.md",
+      "page": "p/CC111.html",
+      "fig": "CC111.svg",
+      "notes": "notes/CC111.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC112",
+      "order": 112,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第三章：美好与震悼",
+      "file": "CC112-抽思美好与震悼.md",
+      "page": "p/CC112.html",
+      "fig": "CC112.svg",
+      "notes": "notes/CC112.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC113",
+      "order": 113,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第四章：详聋与毒药",
+      "file": "CC113-抽思详聋与毒药.md",
+      "page": "p/CC113.html",
+      "fig": "CC113.svg",
+      "notes": "notes/CC113.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC114",
+      "order": 114,
+      "vol": "卷四 九章",
+      "title": "九章·抽思第五章：三五与施报",
+      "file": "CC114-抽思三五与施报.md",
+      "page": "p/CC114.html",
+      "fig": "CC114.svg",
+      "notes": "notes/CC114.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
     }
   ]
 }
