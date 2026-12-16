@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.33.0",
+  "version": "0.34.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 103,
-  "pages": 103,
+  "count": 109,
+  "pages": 109,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC103 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》前三段落 3 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
+      "status": "样张：CC083–CC109 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
     },
     {
       "v": 5,
@@ -1431,6 +1431,84 @@
       "verses": 8,
       "sections": 11,
       "note_rows": 8
+    },
+    {
+      "id": "CC104",
+      "order": 104,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第四章：下浮与来东",
+      "file": "CC104-哀郢下浮与来东.md",
+      "page": "p/CC104.html",
+      "fig": "CC104.svg",
+      "notes": "notes/CC104.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC105",
+      "order": 105,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第五章：大坟与两东门",
+      "file": "CC105-哀郢大坟与两东门.md",
+      "page": "p/CC105.html",
+      "fig": "CC105.svg",
+      "notes": "notes/CC105.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC106",
+      "order": 106,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第六章：九年不复",
+      "file": "CC106-哀郢九年不复.md",
+      "page": "p/CC106.html",
+      "fig": "CC106.svg",
+      "notes": "notes/CC106.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC107",
+      "order": 107,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第七章：承欢与抗行",
+      "file": "CC107-哀郢承欢与抗行.md",
+      "page": "p/CC107.html",
+      "fig": "CC107.svg",
+      "notes": "notes/CC107.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC108",
+      "order": 108,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第八章：憎修美与逾迈",
+      "file": "CC108-哀郢憎修美与逾迈.md",
+      "page": "p/CC108.html",
+      "fig": "CC108.svg",
+      "notes": "notes/CC108.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC109",
+      "order": 109,
+      "vol": "卷四 九章",
+      "title": "九章·哀郢第九章：乱曰·首丘",
+      "file": "CC109-哀郢乱曰首丘.md",
+      "page": "p/CC109.html",
+      "fig": "CC109.svg",
+      "notes": "notes/CC109.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
     }
   ]
 }
