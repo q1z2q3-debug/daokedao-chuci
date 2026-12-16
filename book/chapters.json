@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.29.0",
+  "version": "0.30.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 93,
-  "pages": 93,
+  "count": 96,
+  "pages": 96,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC093 已成（《惜诵》全篇 11 课 / 卷四未完；四联八句一课，每联一行【经】）"
+      "status": "样张：CC083–CC096 已成（《惜诵》全篇 11 课 + 《涉江》前三段落 3 课 / 卷四未完；一课四联，句数随底本自然句读）"
     },
     {
       "v": 5,
@@ -1298,6 +1298,45 @@
       "page": "p/CC093.html",
       "fig": "CC093.svg",
       "notes": "notes/CC093.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC094",
+      "order": 94,
+      "vol": "卷四 九章",
+      "title": "九章·涉江第一章：奇服与高驰",
+      "file": "CC094-涉江奇服与高驰.md",
+      "page": "p/CC094.html",
+      "fig": "CC094.svg",
+      "notes": "notes/CC094.md",
+      "verses": 7,
+      "sections": 11,
+      "note_rows": 7
+    },
+    {
+      "id": "CC095",
+      "order": 95,
+      "vol": "卷四 九章",
+      "title": "九章·涉江第二章：瑶圃与济江湘",
+      "file": "CC095-涉江瑶圃与济江湘.md",
+      "page": "p/CC095.html",
+      "fig": "CC095.svg",
+      "notes": "notes/CC095.md",
+      "verses": 9,
+      "sections": 11,
+      "note_rows": 9
+    },
+    {
+      "id": "CC096",
+      "order": 96,
+      "vol": "卷四 九章",
+      "title": "九章·涉江第三章：舲船与枉陼辰阳",
+      "file": "CC096-涉江舲船与枉陼辰阳.md",
+      "page": "p/CC096.html",
+      "fig": "CC096.svg",
+      "notes": "notes/CC096.md",
       "verses": 8,
       "sections": 11,
       "note_rows": 8
