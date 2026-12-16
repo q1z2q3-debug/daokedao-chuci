@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.38.0",
+  "version": "0.39.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 141,
-  "pages": 141,
+  "count": 151,
+  "pages": 151,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC141 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 + 《怀沙》全篇 11 课 + 《思美人》全篇 9 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
+      "status": "样张：CC083–CC151 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 + 《怀沙》全篇 11 课 + 《思美人》全篇 9 课 + 《惜往日》全篇 10 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
     },
     {
       "v": 5,
@@ -1925,6 +1925,136 @@
       "verses": 2,
       "sections": 11,
       "note_rows": 2
+    },
+    {
+      "id": "CC142",
+      "order": 142,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第一章：曾信与昭诗",
+      "file": "CC142-曾信与昭诗.md",
+      "page": "p/CC142.html",
+      "fig": "CC142.svg",
+      "notes": "notes/CC142.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC143",
+      "order": 143,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第二章：纯庞与考实",
+      "file": "CC143-纯庞与考实.md",
+      "page": "p/CC143.html",
+      "fig": "CC143.svg",
+      "notes": "notes/CC143.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC144",
+      "order": 144,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第三章：溷浊与玄渊",
+      "file": "CC144-溷浊与玄渊.md",
+      "page": "p/CC144.html",
+      "fig": "CC144.svg",
+      "notes": "notes/CC144.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC145",
+      "order": 145,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第四章：壅君与无由",
+      "file": "CC145-壅君与无由.md",
+      "page": "p/CC145.html",
+      "fig": "CC145.svg",
+      "notes": "notes/CC145.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC146",
+      "order": 146,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第五章：百里与子胥",
+      "file": "CC146-百里与子胥.md",
+      "page": "p/CC146.html",
+      "fig": "CC146.svg",
+      "notes": "notes/CC146.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC147",
+      "order": 147,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第六章：介山与訑谩",
+      "file": "CC147-介山与訑谩.md",
+      "page": "p/CC147.html",
+      "fig": "CC147.svg",
+      "notes": "notes/CC147.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC148",
+      "order": 148,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第七章：杂糅与日得",
+      "file": "CC148-杂糅与日得.md",
+      "page": "p/CC148.html",
+      "fig": "CC148.svg",
+      "notes": "notes/CC148.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC149",
+      "order": 149,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第八章：西施与白行",
+      "file": "CC149-西施与白行.md",
+      "page": "p/CC149.html",
+      "fig": "CC149.svg",
+      "notes": "notes/CC149.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC150",
+      "order": 150,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第九章：骐骥与心治",
+      "file": "CC150-骐骥与心治.md",
+      "page": "p/CC150.html",
+      "fig": "CC150.svg",
+      "notes": "notes/CC150.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC151",
+      "order": 151,
+      "vol": "卷四 九章",
+      "title": "九章·惜往日第十章：溘死与赴渊",
+      "file": "CC151-溘死与赴渊.md",
+      "page": "p/CC151.html",
+      "fig": "CC151.svg",
+      "notes": "notes/CC151.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
     }
   ]
 }
