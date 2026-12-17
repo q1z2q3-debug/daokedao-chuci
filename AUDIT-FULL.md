@@ -86,7 +86,8 @@
 - `python3 scripts/full_audit.py`：**11974/11974 项硬核通过 · 0 异常 · 569 口径登记**；
 - `python3 scripts/build_site.py`：BUILD OK · 543 课 · 每课 11 节 · version 0.54.0；重跑幂等（0 变化），`docs/` 545 文件；
 - 版本 `0.54.0` 六处同号：`VERSION`、`CITATION.cff`、`CHANGELOG.md`、`README.md`、`chapters.json`、`docs/index.html`/`llms.txt`/页脚，加 543 母本与 543 附录 front matter；`DESCRIPTION` 语义（CC001–CC543、十一节同构）一致；
-- 实开验证：`CC001` 小注 8 行无越界判断语、8 个 `.note-row`、11 个 `h2`、1 幅内联 SVG；首页 1086 卡、页头「v0.54.0 样张阶段 · 已成 543 课」，无页面脚本错误。
+- 实开验证：`CC001` 小注 8 行无越界判断语、8 个 `.note-row`、11 个 `h2`、1 幅内联 SVG；首页 1086 卡、页头「v0.54.0 样张阶段 · 已成 543 课」，无页面脚本错误；
+- 线上：本地＝远端 `090f74c6`，Pages 首页仍为「v0.54.0 样张阶段 · 已成 543 课」，`p/CC001.html` 已显示收敛后的小注文本，构建产物与仓库一致。
 
 ## 七 结论与边界
 
