@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.47.0",
+  "version": "0.48.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 300,
-  "pages": 300,
+  "count": 309,
+  "pages": 309,
   "volumes": [
     {
       "v": 1,
@@ -59,7 +59,7 @@
     {
       "v": 11,
       "title": "惜誓",
-      "status": "规划"
+      "status": "卷十一《惜誓》全篇已成：CC301–CC309 共 9 课 37 联 74 句；骚体按联成行、感叹领辞照录、无乱辞、不新立同构例外；下接卷十二《招隐士》另卷别篇"
     },
     {
       "v": 12,
@@ -3992,6 +3992,123 @@
       "verses": 4,
       "sections": 11,
       "note_rows": 4
+    },
+    {
+      "id": "CC301",
+      "order": 301,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第一章：惜余与北极",
+      "file": "CC301-惜余与北极.md",
+      "page": "p/CC301.html",
+      "fig": "CC301.svg",
+      "notes": "notes/CC301.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC302",
+      "order": 302,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第二章：朱鸟与昆仑",
+      "file": "CC302-朱鸟与昆仑.md",
+      "page": "p/CC302.html",
+      "fig": "CC302.svg",
+      "notes": "notes/CC302.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC303",
+      "order": 303,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第三章：穷极与再举",
+      "file": "CC303-穷极与再举.md",
+      "page": "p/CC303.html",
+      "fig": "CC303.svg",
+      "notes": "notes/CC303.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC304",
+      "order": 304,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第四章：中国与清商",
+      "file": "CC304-中国与清商.md",
+      "page": "p/CC304.html",
+      "fig": "CC304.svg",
+      "notes": "notes/CC304.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC305",
+      "order": 305,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第五章：故乡与乱世",
+      "file": "CC305-故乡与乱世.md",
+      "page": "p/CC305.html",
+      "fig": "CC305.svg",
+      "notes": "notes/CC305.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC306",
+      "order": 306,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第六章：儃回与权概",
+      "file": "CC306-儃回与权概.md",
+      "page": "p/CC306.html",
+      "fig": "CC306.svg",
+      "notes": "notes/CC306.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC307",
+      "order": 307,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第七章：推迻与砾石",
+      "file": "CC307-推迻与砾石.md",
+      "page": "p/CC307.html",
+      "fig": "CC307.svg",
+      "notes": "notes/CC307.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC308",
+      "order": 308,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第八章：梅伯与背流",
+      "file": "CC308-梅伯与背流.md",
+      "page": "p/CC308.html",
+      "fig": "CC308.svg",
+      "notes": "notes/CC308.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC309",
+      "order": 309,
+      "vol": "卷十一 惜誓",
+      "title": "惜誓·第九章：无功与犬羊",
+      "file": "CC309-无功与犬羊.md",
+      "page": "p/CC309.html",
+      "fig": "CC309.svg",
+      "notes": "notes/CC309.md",
+      "verses": 10,
+      "sections": 11,
+      "note_rows": 10
     }
   ]
 }
