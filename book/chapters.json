@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.43.0",
+  "version": "0.44.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 199,
-  "pages": 199,
+  "count": 204,
+  "pages": 204,
   "volumes": [
     {
       "v": 1,
@@ -39,7 +39,7 @@
     {
       "v": 7,
       "title": "渔父",
-      "status": "规划"
+      "status": "卷七《渔父》全篇已成：CC200–CC204 共 5 课 38 自然句；散文问答主体沿用卷六「每一自然句一行【经】」，末歌四句逐句成行并标两联；篇内混合体制例外；下接卷八《九辩》另卷别篇"
     },
     {
       "v": 8,
@@ -2679,6 +2679,71 @@
       "verses": 10,
       "sections": 11,
       "note_rows": 10
+    },
+    {
+      "id": "CC200",
+      "order": 200,
+      "vol": "卷七 渔父",
+      "title": "渔父·第一章：既放与三闾",
+      "file": "CC200-既放与三闾.md",
+      "page": "p/CC200.html",
+      "fig": "CC200.svg",
+      "notes": "notes/CC200.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC201",
+      "order": 201,
+      "vol": "卷七 渔父",
+      "title": "渔父·第二章：举世与见放",
+      "file": "CC201-举世与见放.md",
+      "page": "p/CC201.html",
+      "fig": "CC201.svg",
+      "notes": "notes/CC201.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC202",
+      "order": 202,
+      "vol": "卷七 渔父",
+      "title": "渔父·第三章：凝滞与歠酾",
+      "file": "CC202-凝滞与歠酾.md",
+      "page": "p/CC202.html",
+      "fig": "CC202.svg",
+      "notes": "notes/CC202.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC203",
+      "order": 203,
+      "vol": "卷七 渔父",
+      "title": "渔父·第四章：新沐与尘埃",
+      "file": "CC203-新沐与尘埃.md",
+      "page": "p/CC203.html",
+      "fig": "CC203.svg",
+      "notes": "notes/CC203.md",
+      "verses": 10,
+      "sections": 11,
+      "note_rows": 10
+    },
+    {
+      "id": "CC204",
+      "order": 204,
+      "vol": "卷七 渔父",
+      "title": "渔父·第五章：莞尔与沧浪",
+      "file": "CC204-莞尔与沧浪.md",
+      "page": "p/CC204.html",
+      "fig": "CC204.svg",
+      "notes": "notes/CC204.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
     }
   ]
 }
