@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.42.0",
+  "version": "0.43.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 192,
-  "pages": 192,
+  "count": 199,
+  "pages": 199,
   "volumes": [
     {
       "v": 1,
@@ -34,7 +34,7 @@
     {
       "v": 6,
       "title": "卜居",
-      "status": "规划"
+      "status": "卷六《卜居》全篇已成：CC193–CC199 共 7 课 65 自然句；散文问答体「每一自然句一行【经】」，领辞独立成行、四言对句各自成行；整卷为底本自然边界同构例外；下接卷七《渔父》另卷别篇"
     },
     {
       "v": 7,
@@ -2585,6 +2585,97 @@
       "page": "p/CC192.html",
       "fig": "CC192.svg",
       "notes": "notes/CC192.md",
+      "verses": 10,
+      "sections": 11,
+      "note_rows": 10
+    },
+    {
+      "id": "CC193",
+      "order": 193,
+      "vol": "卷六 卜居",
+      "title": "卜居·第一章：既放与决疑",
+      "file": "CC193-既放与决疑.md",
+      "page": "p/CC193.html",
+      "fig": "CC193.svg",
+      "notes": "notes/CC193.md",
+      "verses": 11,
+      "sections": 11,
+      "note_rows": 11
+    },
+    {
+      "id": "CC194",
+      "order": 194,
+      "vol": "卷六 卜居",
+      "title": "卜居·第二章：悃款与成名",
+      "file": "CC194-悃款与成名.md",
+      "page": "p/CC194.html",
+      "fig": "CC194.svg",
+      "notes": "notes/CC194.md",
+      "verses": 9,
+      "sections": 11,
+      "note_rows": 9
+    },
+    {
+      "id": "CC195",
+      "order": 195,
+      "vol": "卷六 卜居",
+      "title": "卜居·第三章：危身与事妇人",
+      "file": "CC195-危身与事妇人.md",
+      "page": "p/CC195.html",
+      "fig": "CC195.svg",
+      "notes": "notes/CC195.md",
+      "verses": 9,
+      "sections": 11,
+      "note_rows": 9
+    },
+    {
+      "id": "CC196",
+      "order": 196,
+      "vol": "卷六 卜居",
+      "title": "卜居·第四章：自清与洁楹",
+      "file": "CC196-自清与洁楹.md",
+      "page": "p/CC196.html",
+      "fig": "CC196.svg",
+      "notes": "notes/CC196.md",
+      "verses": 9,
+      "sections": 11,
+      "note_rows": 9
+    },
+    {
+      "id": "CC197",
+      "order": 197,
+      "vol": "卷六 卜居",
+      "title": "卜居·第五章：亢轭与何从",
+      "file": "CC197-亢轭与何从.md",
+      "page": "p/CC197.html",
+      "fig": "CC197.svg",
+      "notes": "notes/CC197.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC198",
+      "order": 198,
+      "vol": "卷六 卜居",
+      "title": "卜居·第六章：溷浊与廉贞",
+      "file": "CC198-溷浊与廉贞.md",
+      "page": "p/CC198.html",
+      "fig": "CC198.svg",
+      "notes": "notes/CC198.md",
+      "verses": 9,
+      "sections": 11,
+      "note_rows": 9
+    },
+    {
+      "id": "CC199",
+      "order": 199,
+      "vol": "卷六 卜居",
+      "title": "卜居·第七章：释策与知事",
+      "file": "CC199-释策与知事.md",
+      "page": "p/CC199.html",
+      "fig": "CC199.svg",
+      "notes": "notes/CC199.md",
       "verses": 10,
       "sections": 11,
       "note_rows": 10
