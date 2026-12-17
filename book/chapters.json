@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.48.0",
+  "version": "0.49.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 309,
-  "pages": 309,
+  "count": 317,
+  "pages": 317,
   "volumes": [
     {
       "v": 1,
@@ -64,7 +64,7 @@
     {
       "v": 12,
       "title": "招隐士",
-      "status": "规划"
+      "status": "卷十二《招隐士》全篇已成：CC310–CC317 共 8 课 30 句；兮字两态、自然句成行、无乱辞、不新立同构例外；下接卷十三《七谏》另卷别篇"
     },
     {
       "v": 13,
@@ -4109,6 +4109,110 @@
       "verses": 10,
       "sections": 11,
       "note_rows": 10
+    },
+    {
+      "id": "CC310",
+      "order": 310,
+      "vol": "卷十二 招隐士",
+      "title": "招隐士·第一章：桂树与溪谷",
+      "file": "CC310-桂树与溪谷.md",
+      "page": "p/CC310.html",
+      "fig": "CC310.svg",
+      "notes": "notes/CC310.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC311",
+      "order": 311,
+      "vol": "卷十二 招隐士",
+      "title": "招隐士·第二章：猿狖与春草",
+      "file": "CC311-猿狖与春草.md",
+      "page": "p/CC311.html",
+      "fig": "CC311.svg",
+      "notes": "notes/CC311.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC312",
+      "order": 312,
+      "vol": "卷十二 招隐士",
+      "title": "招隐士·第三章：岁暮与山曲",
+      "file": "CC312-岁暮与山曲.md",
+      "page": "p/CC312.html",
+      "fig": "CC312.svg",
+      "notes": "notes/CC312.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC313",
+      "order": 313,
+      "vol": "卷十二 招隐士",
+      "title": "招隐士·第四章：恫慌与虎豹",
+      "file": "CC313-恫慌与虎豹.md",
+      "page": "p/CC313.html",
+      "fig": "CC313.svg",
+      "notes": "notes/CC313.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC314",
+      "order": 314,
+      "vol": "卷十二 招隐士",
+      "title": "招隐士·第五章：深林与青莎",
+      "file": "CC314-深林与青莎.md",
+      "page": "p/CC314.html",
+      "fig": "CC314.svg",
+      "notes": "notes/CC314.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC315",
+      "order": 315,
+      "vol": "卷十二 招隐士",
+      "title": "招隐士·第六章：白鹿与猕猴",
+      "file": "CC315-白鹿与猕猴.md",
+      "page": "p/CC315.html",
+      "fig": "CC315.svg",
+      "notes": "notes/CC315.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC316",
+      "order": 316,
+      "vol": "卷十二 招隐士",
+      "title": "招隐士·第七章：慕类与亡曹",
+      "file": "CC316-慕类与亡曹.md",
+      "page": "p/CC316.html",
+      "fig": "CC316.svg",
+      "notes": "notes/CC316.md",
+      "verses": 4,
+      "sections": 11,
+      "note_rows": 4
+    },
+    {
+      "id": "CC317",
+      "order": 317,
+      "vol": "卷十二 招隐士",
+      "title": "招隐士·第八章：王孙与久留",
+      "file": "CC317-王孙与久留.md",
+      "page": "p/CC317.html",
+      "fig": "CC317.svg",
+      "notes": "notes/CC317.md",
+      "verses": 2,
+      "sections": 11,
+      "note_rows": 2
     }
   ]
 }
