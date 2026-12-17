@@ -1,10 +1,10 @@
 {
   "book": "润泽说 道可道之楚辞",
-  "version": "0.40.0",
+  "version": "0.41.0",
   "source": "王逸《楚辞章句》十七卷本",
   "collation": "洪兴祖《楚辞补注》",
-  "count": 156,
-  "pages": 156,
+  "count": 170,
+  "pages": 170,
   "volumes": [
     {
       "v": 1,
@@ -24,7 +24,7 @@
     {
       "v": 4,
       "title": "九章",
-      "status": "样张：CC083–CC156 已成（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 + 《怀沙》全篇 11 课 + 《思美人》全篇 9 课 + 《惜往日》全篇 10 课 + 《橘颂》全篇 5 课 / 卷四未完；一课四联，句数随底本自然句读；乱辞独立成课）"
+      "status": "卷四《九章》全篇已成：CC083–CC170 共 88 课（《惜诵》全篇 11 课 + 《涉江》全篇 7 课 + 《哀郢》全篇 9 课 + 《抽思》全篇 12 课 + 《怀沙》全篇 11 课 + 《思美人》全篇 9 课 + 《惜往日》全篇 10 课 + 《橘颂》全篇 5 课 + 《悲回风》全篇 14 课）；一课四联，句数随底本自然句读；乱辞独立成课；下接卷五《远游》另卷别篇"
     },
     {
       "v": 5,
@@ -2120,6 +2120,188 @@
       "verses": 4,
       "sections": 11,
       "note_rows": 4
+    },
+    {
+      "id": "CC157",
+      "order": 157,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第一章：摇蕙与彭咸",
+      "file": "CC157-摇蕙与彭咸.md",
+      "page": "p/CC157.html",
+      "fig": "CC157.svg",
+      "notes": "notes/CC157.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC158",
+      "order": 158,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第二章：号群与自贶",
+      "file": "CC158-号群与自贶.md",
+      "page": "p/CC158.html",
+      "fig": "CC158.svg",
+      "notes": "notes/CC158.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC159",
+      "order": 159,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第三章：远志与隐伏",
+      "file": "CC159-远志与隐伏.md",
+      "page": "p/CC159.html",
+      "fig": "CC159.svg",
+      "notes": "notes/CC159.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC160",
+      "order": 160,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第四章：长夜与於邑",
+      "file": "CC160-长夜与於邑.md",
+      "page": "p/CC160.html",
+      "fig": "CC160.svg",
+      "notes": "notes/CC160.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC161",
+      "order": 161,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第五章：纕膺与案志",
+      "file": "CC161-纕膺与案志.md",
+      "page": "p/CC161.html",
+      "fig": "CC161.svg",
+      "notes": "notes/CC161.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC162",
+      "order": 162,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第六章：岁颓与常愁",
+      "file": "CC162-岁颓与常愁.md",
+      "page": "p/CC162.html",
+      "fig": "CC162.svg",
+      "notes": "notes/CC162.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC163",
+      "order": 163,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第七章：孤子与无应",
+      "file": "CC163-孤子与无应.md",
+      "page": "p/CC163.html",
+      "fig": "CC163.svg",
+      "notes": "notes/CC163.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC164",
+      "order": 164,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第八章：郁郁与纯物",
+      "file": "CC164-郁郁与纯物.md",
+      "page": "p/CC164.html",
+      "fig": "CC164.svg",
+      "notes": "notes/CC164.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC165",
+      "order": 165,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第九章：漫漫与峭岸",
+      "file": "CC165-漫漫与峭岸.md",
+      "page": "p/CC165.html",
+      "fig": "CC165.svg",
+      "notes": "notes/CC165.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC166",
+      "order": 166,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第十章：摅虹与清江",
+      "file": "CC166-摅虹与清江.md",
+      "page": "p/CC166.html",
+      "fig": "CC166.svg",
+      "notes": "notes/CC166.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC167",
+      "order": 167,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第十一章：涌湍与遥遥",
+      "file": "CC167-涌湍与遥遥.md",
+      "page": "p/CC167.html",
+      "fig": "CC167.svg",
+      "notes": "notes/CC167.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC168",
+      "order": 168,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第十二章：潏潏与枉策",
+      "file": "CC168-潏潏与枉策.md",
+      "page": "p/CC168.html",
+      "fig": "CC168.svg",
+      "notes": "notes/CC168.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC169",
+      "order": 169,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第十三章：介子与子胥",
+      "file": "CC169-介子与子胥.md",
+      "page": "p/CC169.html",
+      "fig": "CC169.svg",
+      "notes": "notes/CC169.md",
+      "verses": 8,
+      "sections": 11,
+      "note_rows": 8
+    },
+    {
+      "id": "CC170",
+      "order": 170,
+      "vol": "卷四 九章",
+      "title": "九章·悲回风第十四章：申徒与蹇产",
+      "file": "CC170-申徒与蹇产.md",
+      "page": "p/CC170.html",
+      "fig": "CC170.svg",
+      "notes": "notes/CC170.md",
+      "verses": 6,
+      "sections": 11,
+      "note_rows": 6
     }
   ]
 }
