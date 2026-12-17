@@ -53,8 +53,12 @@ footer{margin-top:30px;font-size:12px;color:var(--qing);text-align:center;line-h
 .note-body p{margin:3px 0}
 .note-body b{font-weight:600;color:var(--qing);margin-right:6px;font-size:12px}
 .note-xiao{font-size:13px}
+.audit-links{display:inline-block;margin-top:6px;font-size:12px}
+.audit-links a,.audit-entry a{color:var(--zhu);text-decoration:none;margin:0 4px}
+.audit-entry{border:1px solid var(--jin);padding:4px 16px 12px;margin:18px 0;background:#f0e9d9;font-size:14px}
+.audit-entry h2{margin-top:14px}
 </style></head><body><div class="wrap">
-<header><div class="kicker">润泽说 · 道可道之楚辞 · v0.54.0</div>
+<header><div class="kicker">润泽说 · 道可道之楚辞 · v0.55.0</div>
 <h1>CC278　大招·第五章：代水与颢颢</h1>
 <div class="sub">卷十 大招　·　课号 CC278　·　十一节同构</div></header>
 <blockquote>卷十《大招章句第十》第五段落 · 本课 4 行<span class="tag">经</span> 4 句 · 自「魂乎无西」至「寒凝凝只」</blockquote>
@@ -160,33 +164,38 @@ footer{margin-top:30px;font-size:12px;color:var(--qing);text-align:center;line-h
 <section class="notes" id="notes">
 <div class="notes-h">附录 · 小字注解（逐句对应）</div>
 <p class="notes-lead">原文依 <code>book/CC278-代水与颢颢.md</code> 第二节<span class="tag">经</span>层4句（全篇「只」字句群按「每一自然句一行<span class="tag">经</span>」；一课四联、每联一自然句；句数随底本自然句读；八段段界与十一个结构段标签只作附注、不充当课界）逐句拆开，拆后合拢仍与底本逐字相同。 本课领辞行已计入<span class="tag">经</span>层自然句，与所领四言句同处一行、随逐句对照成行；不另作「领辞照录」层、不提为独立行、不删不改不并入别行。 <strong>卷十领辞口径</strong>：按 CSV 逐句核全篇领辞 30 见＝归徕类 23（魂乎归徕 18、魂兮归徕 2、魂魄归徕 2、魂乎徕归 1）＋无 X 类 7（魂乎无东 1、无南 2、无西 2、无北 1、无往 1），全部计入<span class="tag">经</span>与逐句对照，<strong>不启用 <code>leadci</code></strong>，以 <code>lingci_rule</code> 字段驱动附录凡例（沿用卷六字段、不改生成器判据）。<strong>与卷六《卜居》「领辞独立成行」、卷九《招魂》对话／叙事领辞独立成行的口径均不同</strong>：卷十领辞是韵文句群的前半句，与后半句共押只韵，拆行即破句读，故「领辞＋四言」同处一行；卷九「乱曰」乐章领辞按卷四先例走 <code>leadci</code>＋<code>leadci_note</code> 照录层、不计入逐句对照，<strong>卷十全篇无「乱曰」亦无「倡曰／少歌曰／重曰／讯曰／计曰」，无对象可挂，<code>leadci</code> 与 <code>leadci_note</code> 留空</strong>；<strong>「乱辞独立成课」在卷十不适用</strong>。只字句群按「每一自然句一行<span class="tag">经</span>」不按句对／排比组压行；八段段界只作附注、不充当课界。 小注逐条回指课稿第四节<span class="tag">训</span>层「底本注语辑录」（王逸《章句》／洪兴祖《补注》通行注语，已登记为本库已收引文）；附录只回指不另造，无注可引者记「—」。 注语只登记文本、不取为定论；本库未做逐字版本对校，异读与推算分歧由课稿第九节存疑负责，校记只回指不立断。 小字为排版层，不是低一等的内容：释文、小注、校记三段并列，皆不改<span class="tag">经</span>层一字。</p>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>魂乎无西，多害伤只。</div>
+<div class="note-row" id="n1"><div class="note-yuan"><span class="tag">经</span>魂乎无西，多害伤只。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>魂乎无西，多害伤啊。</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十注以逐句训字＋句末「言……也」串讲为主，本批除报告第 3 章可确证短训与两处段末总释外未取得逐字原文；串讲型注语随所在句行、不另立段注行，朱子叶音与补曰异文一律入注语层、不入<span class="tag">经</span>；洪补「只音止，语已词」与《说文》「语已词也」、朱熹《集注》音叶与解题、屈复《楚辞新集注》分段说、《楚辞辩证》、王夫之《楚辞通释》、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》、《文选》李善注与五臣注、《古赋辩体》祝氏说均只列名留档、不作引据；不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／新集注与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第17句「魂乎无西，多害伤只。」：本课此句未见报告第 4 章所列实质异文不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>魂乎无北，北有寒山，逴龙赩只。</div>
+<div class="note-row" id="n2"><div class="note-yuan"><span class="tag">经</span>魂乎无北，北有寒山，逴龙赩只。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>魂乎无北，北有寒山，逴龙赩啊。</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十注以逐句训字＋句末「言……也」串讲为主，本批除报告第 3 章可确证短训与两处段末总释外未取得逐字原文；串讲型注语随所在句行、不另立段注行，朱子叶音与补曰异文一律入注语层、不入<span class="tag">经</span>；洪补「只音止，语已词」与《说文》「语已词也」、朱熹《集注》音叶与解题、屈复《楚辞新集注》分段说、《楚辞辩证》、王夫之《楚辞通释》、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》、《文选》李善注与五臣注、《古赋辩体》祝氏说均只列名留档、不作引据；不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／新集注与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第18句「魂乎无北，北有寒山，逴龙赩只。」：逴龙赩只／逴一作连、一作卓；魂乎无北一作魂乎无往不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>代水不可涉，深不可测只。</div>
+<div class="note-row" id="n3"><div class="note-yuan"><span class="tag">经</span>代水不可涉，深不可测只。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>代水不可涉，深不可测啊。</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十注以逐句训字＋句末「言……也」串讲为主，本批除报告第 3 章可确证短训与两处段末总释外未取得逐字原文；串讲型注语随所在句行、不另立段注行，朱子叶音与补曰异文一律入注语层、不入<span class="tag">经</span>；洪补「只音止，语已词」与《说文》「语已词也」、朱熹《集注》音叶与解题、屈复《楚辞新集注》分段说、《楚辞辩证》、王夫之《楚辞通释》、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》、《文选》李善注与五臣注、《古赋辩体》祝氏说均只列名留档、不作引据；不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／新集注与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第19句「代水不可涉，深不可测只。」：本课此句未见报告第 4 章所列实质异文不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>天白颢颢，寒凝凝只。</div>
+<div class="note-row" id="n4"><div class="note-yuan"><span class="tag">经</span>天白颢颢，寒凝凝只。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>天白颢颢，寒凝凝啊。</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十注以逐句训字＋句末「言……也」串讲为主，本批除报告第 3 章可确证短训与两处段末总释外未取得逐字原文；串讲型注语随所在句行、不另立段注行，朱子叶音与补曰异文一律入注语层、不入<span class="tag">经</span>；洪补「只音止，语已词」与《说文》「语已词也」、朱熹《集注》音叶与解题、屈复《楚辞新集注》分段说、《楚辞辩证》、王夫之《楚辞通释》、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》、《文选》李善注与五臣注、《古赋辩体》祝氏说均只列名留档、不作引据；不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／新集注与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第20句「天白颢颢，寒凝凝只。」：本课此句未见报告第 4 章所列实质异文不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
 </section>
-<div class="pager"><span><a href="p/CC277.html">← 上一篇 CC277</a></span><span><a href="p/CC279.html">下一课 CC279 →</a></span></div>
+<div class="pager"><span><a href="CC277.html">← 上一篇 CC277</a></span><span><a href="CC279.html">下一课 CC279 →</a></span></div>
 <footer>底本 王逸《楚辞章句》 · 参校 洪兴祖《楚辞补注》<br>
 正文 CC BY-NC-SA 4.0 · 经文属公有领域 · 本页由 scripts/build_site.py 生成，不手改<br>
-润泽说 道可道之楚辞 v0.54.0（样张阶段 · 非全书）</footer>
+润泽说 道可道之楚辞 v0.55.0（样张阶段 · 非全书）<br>
+<span class="audit-links">样张｜v0.55.0｜<a href="../audit/index.html">全库通校</a> · <a href="../audit/variants.html">异文汇总 769</a> · <a href="../audit/registers.html">口径登记 569</a> · <a href="../audit/license.html">许可与引用</a> · <a href="../audit/BUILD.json">构建指纹</a>｜audit 8148/8148 · full_audit 11974/11974 PASS</span></footer>
 </div></body></html>

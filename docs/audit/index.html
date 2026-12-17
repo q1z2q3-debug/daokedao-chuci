@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全库通校报告 · 道可道之楚辞</title>
+<style>
+:root{--paper:#f5efe2;--ink:#2b2620;--zhu:#a33a2b;--qing:#4a6a6a;--jin:#b08d57}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+ font-family:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",serif;
+ line-height:1.95;font-size:17px;-webkit-text-size-adjust:100%}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 64px}
+header{border-bottom:1px solid var(--jin);padding-bottom:14px;margin-bottom:22px}
+.kicker{font-size:12px;letter-spacing:.22em;color:var(--qing)}
+h1{font-size:26px;line-height:1.45;margin:10px 0 6px;font-weight:600}
+.sub{font-size:13px;color:var(--qing)}
+blockquote{margin:14px 0;padding:10px 14px;border-left:3px solid var(--jin);
+ background:#efe7d6;font-size:14px;color:var(--qing)}
+nav.toc{font-size:13px;line-height:2.1;background:#eee6d4;padding:12px 16px;margin:18px 0 26px}
+nav.toc a{color:var(--qing);text-decoration:none;margin-right:14px;white-space:nowrap}
+h2{font-size:20px;margin:34px 0 12px;padding-left:12px;border-left:4px solid var(--zhu);font-weight:600}
+p{margin:10px 0}
+.l-jing{font-size:21px;line-height:2.15;letter-spacing:.04em}
+.l-xun{color:#3a342c}
+.l-ci{color:#43362f}
+.l-jing-src{margin-left:0}
+.tag{display:inline-block;min-width:2.2em;text-align:center;font-size:12px;
+ padding:0 4px;margin-right:8px;border:1px solid currentColor;vertical-align:2px;
+ font-family:serif;line-height:1.6}
+.l-jing .tag{color:var(--zhu);background:#f2e0dc}
+.l-xun .tag{color:var(--jin);background:#f0e6d2}
+.l-ci .tag{color:var(--ink);background:#e6e0d2}
+.l-jing2 .tag{color:var(--qing);background:#e8ece8}
+code{font-family:"Menlo",monospace;font-size:13px;background:#e9e2d2;padding:1px 5px;color:var(--qing)}
+strong{font-weight:700}
+.fig{margin:24px 0;text-align:center}
+.fig svg{width:100%;height:auto;max-width:760px}
+.pager{display:flex;justify-content:space-between;border-top:1px solid var(--jin);
+ margin-top:36px;padding-top:14px;font-size:14px;color:var(--qing)}
+.pager a{color:var(--zhu);text-decoration:none}
+footer{margin-top:30px;font-size:12px;color:var(--qing);text-align:center;line-height:2}
+.card{border:1px solid var(--jin);padding:16px;margin:16px 0;background:#f0e9d9}
+.card a{color:var(--zhu);text-decoration:none;font-size:19px}
+.vol{font-size:14px;line-height:2;color:var(--qing)}
+.notes{margin-top:38px;border-top:2px solid var(--jin);padding-top:14px}
+.notes-h{font-size:19px;margin:0 0 6px;color:var(--zhu);font-weight:600}
+.notes-lead{font-size:12.5px;color:var(--qing);line-height:1.85;margin:0 0 18px}
+.note-row{margin:0 0 16px;padding:0 0 14px;border-bottom:1px dotted var(--jin)}
+.note-yuan{font-size:19px;line-height:1.9;letter-spacing:.03em;color:var(--ink)}
+.note-yuan .tag{color:var(--zhu);background:#f2e0dc}
+.note-body{margin-top:5px;padding-left:14px;border-left:2px solid #ddd0b4;
+ font-size:13px;line-height:1.85;color:#5a534a}
+.note-body p{margin:3px 0}
+.note-body b{font-weight:600;color:var(--qing);margin-right:6px;font-size:12px}
+.note-xiao{font-size:13px}
+.audit-links{display:inline-block;margin-top:6px;font-size:12px}
+.audit-links a,.audit-entry a{color:var(--zhu);text-decoration:none;margin:0 4px}
+.audit-entry{border:1px solid var(--jin);padding:4px 16px 12px;margin:18px 0;background:#f0e9d9;font-size:14px}
+.audit-entry h2{margin-top:14px}
+
+table{border-collapse:collapse;width:100%;font-size:13px;margin:12px 0}
+th,td{border:1px solid var(--jin);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#eee6d4;color:var(--ink)}
+td.vid{font-family:Menlo,monospace;font-size:12px;color:var(--qing)}
+.audit-nav a{margin-right:10px;color:var(--zhu);text-decoration:none;font-size:13px}
+.small{font-size:12.5px;color:var(--qing)}
+</style></head><body><div class="wrap">
+<header><div class="kicker">全库通校与验收 · v0.55.0 · 样张阶段</div>
+<h1>全库通校报告</h1>
+<div class="sub">润泽说 道可道之楚辞 · 底本王逸《楚辞章句》 · 参校洪兴祖《楚辞补注》</div></header>
+<nav class="audit-nav"><a href="index.html">通校报告</a> · <a href="variants.html">异文汇总</a> · <a href="registers.html">口径登记</a> · <a href="license.html">许可与引用</a> · <a href="BUILD.json">构建指纹</a> · <a href="../index.html">回书目</a></nav>
+<blockquote>【训】<span class="tag">训</span>通校留档可读版：543 课 / 17 卷 / 2915 行【经】 / 4238 逐句 / 26757 字（去标点）/ 2311 兮见 / 769 条实质异文；audit 8148/8148、full_audit 11974/11974。仍属样张阶段、不是考订成稿。</blockquote><h2>AUDIT-FULL.md · 全库通校留档（v0.54.0 · 2026-12-17）</h2>
+<blockquote><strong>通校范围</strong>：<code>book/</code> 543 课稿、<code>book/notes/</code> 543 小字附录、<code>assets/fig/</code> 543 义理图、<code>docs/</code> 545 个页面、<code>book/chapters.json</code>、<code>scripts/audit.py</code> 的 <code>BASE_VERSES</code> 独立底本基准、17 卷卷目、46 份 <code>AUDIT-CCxxx.md</code> 推进留档，以及版本、导航、异文与构建产物之间的对账。</blockquote>
+<blockquote><strong>通校方法</strong>：新增只读脚本 <code>scripts/full_audit.py</code>，与 <code>audit.py</code>（每课 15 项硬判据）分工——本脚本只管「课与课之间、层与层之间、源文件与构建产物之间」的一致性；<strong>不改 <code>audit.py</code> 判据、不改 <code>build_site.py</code>、不改 <code>book/体例.md</code>、不升版本号</strong>。</blockquote>
+<blockquote><strong>结论</strong>：<strong>11974/11974 项硬核通过、0 异常</strong>，569 项作口径登记；核正 1 处历史小注越界（<code>CC001</code> 句五、句六），经文一字未动。</blockquote>
+<h2>一 全库规模（截至 v0.54.0）</h2>
+<table><thead><tr><th>项</th><th>数</th></tr></thead><tbody>
+<tr><td>已成课 / 卷</td><td>543 课 / 17 卷</td></tr>
+<tr><td><span class="tag">经</span>行 / 逐句附录</td><td>2915 行 / 4238 句</td></tr>
+<tr><td>经文去标点字数</td><td>26757 字</td></tr>
+<tr><td>兮字见数</td><td>2311 见</td></tr>
+<tr><td>母本·附录·义理图·阅读页</td><td>各 543 份（＋入口页、<code>llms.txt</code>）</td></tr>
+<tr><td>验收规模</td><td><code>audit.py</code> 8148 项 ＋ <code>full_audit.py</code> 11974 项</td></tr>
+<tr><td>实质异文登记</td><td>769 条（明细见 <code>AUDIT-异文汇总.csv</code>）</td></tr>
+</tbody></table>
+<p><strong>卷次连排</strong>：卷一 <code>CC001</code>–<code>CC045</code>（45）、卷二 <code>CC046</code>–<code>CC056</code>（11）、卷三 <code>CC057</code>–<code>CC082</code>（26）、卷四 <code>CC083</code>–<code>CC170</code>（88）、卷五 <code>CC171</code>–<code>CC192</code>（22）、卷六 <code>CC193</code>–<code>CC199</code>（7）、卷七 <code>CC200</code>–<code>CC204</code>（5）、卷八 <code>CC205</code>–<code>CC236</code>（32）、卷九 <code>CC237</code>–<code>CC273</code>（37）、卷十 <code>CC274</code>–<code>CC300</code>（27）、卷十一 <code>CC301</code>–<code>CC309</code>（9）、卷十二 <code>CC310</code>–<code>CC317</code>（8）、卷十三 <code>CC318</code>–<code>CC369</code>（52）、卷十四 <code>CC370</code>–<code>CC389</code>（20）、卷十五 <code>CC390</code>–<code>CC420</code>（31）、卷十六 <code>CC421</code>–<code>CC496</code>（76）、卷十七 <code>CC497</code>–<code>CC543</code>（47）。各卷课号连续、卷间不跳号、不重号，末卷终点 <code>CC543</code>。</p>
+<h2>二 十一组核验结论</h2>
+<table><thead><tr><th>组</th><th>硬核通过</th><th>异常</th></tr></thead><tbody>
+<tr><td>1 文件对账</td><td>7</td><td>0</td></tr>
+<tr><td>2 课号与 front matter</td><td>1665</td><td>0</td></tr>
+<tr><td>3 经文逐字回指</td><td>2172</td><td>0</td></tr>
+<tr><td>4 附录四行与注语回指</td><td>2172</td><td>0</td></tr>
+<tr><td>5 今译跨层口径</td><td>1</td><td>0</td></tr>
+<tr><td>6 十一节与四层</td><td>1604</td><td>0</td></tr>
+<tr><td>7 图与页面</td><td>2175</td><td>0</td></tr>
+<tr><td>8 版本同号</td><td>545</td><td>0</td></tr>
+<tr><td>9 异文边界</td><td>545</td><td>0</td></tr>
+<tr><td>10 跨课结构</td><td>1086</td><td>0</td></tr>
+<tr><td>11 AUDIT 留档</td><td>2</td><td>0</td></tr>
+<tr><td><strong>合计</strong></td><td><strong>11974</strong></td><td><strong>0</strong></td></tr>
+</tbody></table>
+<p>核验内容依次为：五类文件与篇目表 id 集合对齐；<code>CC%03d</code>＝<code>order</code>＝front matter、卷次连续、<code>volumes</code> 17 条；独立基准 <code>BASE_VERSES</code> ↔ 课稿<span class="tag">经</span> ↔ 页面 <code>.l-jing</code> ↔ 附录【原文】合拢 ↔ <code>verses</code>/<code>note_rows</code>；每句【释文】【小注】【校记】齐备、小注逐条等于第四节辑录条目＋回指标记、辑录条目数＝逐句数；今译合拢与释文合拢；十一节次序与页面 <code>h2</code>、段落层标签；SVG 760×540 纸墨五色、内联一致、零外链、pager 相邻链、index 1086 卡、<code>llms.txt</code> 543 行；版本六处同号＋543 母本／543 附录／543 页脚；经文不混入校语、异文条目可汇总；卷首语「自 X 至 Y」与经文首末句、坐标数；46 份推进留档编号合法且 <code>AUDIT-CC496.md</code> 在库。</p>
+<h2>三 逐句回指链（4238 句 · 本批核心）</h2>
+<p>按「一句一链」核验，每句串联以下环节：</p>
+<p>1. <code>BASE_VERSES</code> 独立底本行 → 课稿第二节<span class="tag">经</span>行（543 课全等）； 2. <span class="tag">经</span>行 → 阅读页 <code>&lt;p class=&quot;l-jing&quot;&gt;</code>（543 课全等）； 3. <span class="tag">经</span>合拢 → 附录逐句【原文】合拢（4238 句全等，逐字不增不减不改）； 4. 附录【释文】 ↔ 课稿第五节今译合拢（去标点后比对，节奏／译语差异另作口径登记）； 5. 附录【小注】 ↔ 课稿第四节「底本注语辑录」同序号条目（去〔见课稿第四节·底本注语辑录〕后逐字相等）； 6. 附录【校记】 ↔ 课稿第九节回指入口（含「第九节／课稿第／CCxxx」之一者为准，无异文课另作口径登记）； 7. 卷首语「自 X 至 Y」 ↔ 本课经文首句／末句；卷首语坐标数 ↔ <code>verses</code>； 8. <code>chapters.json</code> 字段 ↔ front matter ↔ 文件路径 ↔ pager 前后课 ↔ 首页卡片 ↔ <code>llms.txt</code> 条目。</p>
+<p><strong>唯一核正</strong>：<code>CC001</code> 句五、句六【小注】较课稿第四节「底本注语辑录」多出编者判断语（「指先父，非天、非君」「冒号领起末二句，明『嘉名』之实」），与体例第七节「小注须先登记于课稿第四节、附录只回指不另造注语」不合。按体例把两句小注收敛为辑录原文（判断语本已在课稿第四节<span class="tag">训</span><strong>皇考</strong>段等处登记，不丢信息）；<strong>不改动经文、今译、注语辑录与判据</strong>。重跑 <code>python3 scripts/build_site.py</code> 后仅 <code>docs/p/CC001.html</code> 变化，再跑一次 0 变化；<code>audit.py</code> 仍 8148/8148，<code>full_audit.py</code> 小注回指由 542/543 升为 543/543。</p>
+<h2>四 异文汇总（769 条）</h2>
+<p><strong>口径</strong>：附录【校记】含「一作／一云／一曰／或作／一本／后世传本／今本／讹字／衍文／作「…」」之一，且非「未见报告异文清单所列本课实质异文」占位者，记 1 条实质异文登记。<strong>一律只作异文登记、不改经文、不作叶韵改读、不作补字改定、不作错简复原</strong>；洪补音切与「一作」校语只登记、不定从。</p>
+<table><thead><tr><th>卷</th><th>条</th><th>卷</th><th>条</th></tr></thead><tbody>
+<tr><td>卷一 离骚经</td><td>68</td><td>卷十 大招</td><td>25</td></tr>
+<tr><td>卷二 九歌</td><td>65</td><td>卷十一 惜誓</td><td>36</td></tr>
+<tr><td>卷三 天问</td><td>96</td><td>卷十二 招隐士</td><td>20</td></tr>
+<tr><td>卷四 九章</td><td>177</td><td>卷十三 七谏</td><td>0</td></tr>
+<tr><td>卷五 远游</td><td>4</td><td>卷十四 哀时命</td><td>114</td></tr>
+<tr><td>卷六 卜居</td><td>25</td><td>卷十五 九怀</td><td>0</td></tr>
+<tr><td>卷七 渔父</td><td>19</td><td>卷十六 九叹</td><td>68</td></tr>
+<tr><td>卷八 九辩</td><td>1</td><td>卷十七 九思</td><td>47</td></tr>
+<tr><td>卷九 招魂</td><td>4</td><td><strong>合计</strong></td><td><strong>769</strong></td></tr>
+</tbody></table>
+<p>卷十三、卷十五校记以「未见…实质异文」占位式为主，故本口径下 0 条，不等于两卷无异文留档；其异说仍归各课第九节。<strong>边界核验</strong>：543 课<span class="tag">经</span>层均无校语混入（0 例外）；课稿第九节含「不改经文／不作叶韵改读／不作补字改定」三句固定措辞者 430 课，其余 113 课为早期／异型措辞，仍守同一边界。</p>
+<p><strong>明细</strong>：<code>AUDIT-异文汇总.csv</code>（UTF-8 BOM，769 行），字段为「卷／课号／句序／底本原文／异文与校语（附录校记）／课稿第九节对应条目」，可用 <code>python3 scripts/full_audit.py --csv AUDIT-异文汇总.csv</code> 重新导出。</p>
+<h2>五 口径登记（569 项，不作判据、不判异常）</h2>
+<p>· <strong>44 课</strong>校记用「—（…）」或「同上，与句七共一条异文」式，无「第九节」字样回指入口，属早期卷无异文课口径，仍给得出可回指的课稿节次或课次，不另立断语；</p>
+<p>· <strong>25 课</strong>节内出现混层标签（领辞照录、段内附注等），属体例允许的段内层标注，四层分离与十一节次序不受影响；</p>
+<p>· <strong>43 课</strong>今译合拢与释文合拢有差异：42 课仅「啊」字节奏差（早期联译不带「啊」、逐句释文带「啊」），<code>CC001</code> 1 课为早期样张译语与后出逐句释文的实质差异，均只登记、不回填、不改经文；</p>
+<p>· <strong>113 课</strong>第九节非三句固定措辞；<strong>卷首语坐标量词</strong>「句」517 课、「问」26 课（卷三《天问》问群口径），数字与 <code>verses</code> 全部相符；</p>
+<p>· 上述均为层内标注与早期措辞差异，不倒灌经文、不改 <code>audit.py</code> 判据、不改 <code>build_site.py</code>、不新立体例例外。</p>
+<h2>六 双验收与线上</h2>
+<p>· <code>python3 scripts/audit.py</code>：<strong>8148/8148 项 · 全部通过</strong>（判据一字未动）；</p>
+<p>· <code>python3 scripts/full_audit.py</code>：<strong>11974/11974 项硬核通过 · 0 异常 · 569 口径登记</strong>；</p>
+<p>· <code>python3 scripts/build_site.py</code>：BUILD OK · 543 课 · 每课 11 节 · version 0.54.0；重跑幂等（0 变化），<code>docs/</code> 545 文件；</p>
+<p>· 版本 <code>0.54.0</code> 六处同号：<code>VERSION</code>、<code>CITATION.cff</code>、<code>CHANGELOG.md</code>、<code>README.md</code>、<code>chapters.json</code>、<code>docs/index.html</code>/<code>llms.txt</code>/页脚，加 543 母本与 543 附录 front matter；<code>DESCRIPTION</code> 语义（CC001–CC543、十一节同构）一致；</p>
+<p>· 实开验证：<code>CC001</code> 小注 8 行无越界判断语、8 个 <code>.note-row</code>、11 个 <code>h2</code>、1 幅内联 SVG；首页 1086 卡、页头「v0.54.0 样张阶段 · 已成 543 课」，无页面脚本错误；</p>
+<p>· 线上：本地＝远端 <code>090f74c6</code>，Pages 首页仍为「v0.54.0 样张阶段 · 已成 543 课」，<code>p/CC001.html</code> 已显示收敛后的小注文本，构建产物与仓库一致。</p>
+<h2>七 结论与边界</h2>
+<p><strong>全库通校通过</strong>：543 课、17 卷、2915 行<span class="tag">经</span>、4238 逐句、26757 字去标点经文、2311 兮见、769 条实质异文登记，源文件—附录—页面—卷目—导航—版本全部对得上，唯一核正为 <code>CC001</code> 两句小注越界且已按体例收敛。本批<strong>不改经文一字、不改判据、不改体例、不升版本号、不注册总站、不出包、不冒充考订成稿</strong>，仍属样张阶段。通校脚本、报告与异文汇总随本批同步 GitHub。</p><h2>复现命令与离线回归</h2><p><code>python3 scripts/audit.py</code> · <code>python3 scripts/full_audit.py</code> · <code>python3 scripts/full_audit.py --csv AUDIT-异文汇总.csv</code> · <code>python3 scripts/full_audit.py --registers AUDIT-口径登记.csv</code> · <code>python3 scripts/build_site.py</code> · <code>python3 scripts/meta_audit.py</code></p><p class="small">干净工作树、仅运行时依赖条件下退出码应为 0；不放网络抓取、依赖安装与模型推理进默认验收链路。专家团队升级指导报告留档于仓库根 <code>AUDIT-UPGRADE-专家团队升级指导报告.md</code>。</p>
+<footer>正文 CC BY-NC-SA 4.0 · 经文属公有领域 · 构建代码 MIT<br>
+本页由 scripts/build_site.py 生成，不手改 · v0.55.0（样张阶段 · 非全书）</footer>
+</div></body></html>

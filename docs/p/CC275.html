@@ -53,8 +53,12 @@ footer{margin-top:30px;font-size:12px;color:var(--qing);text-align:center;line-h
 .note-body p{margin:3px 0}
 .note-body b{font-weight:600;color:var(--qing);margin-right:6px;font-size:12px}
 .note-xiao{font-size:13px}
+.audit-links{display:inline-block;margin-top:6px;font-size:12px}
+.audit-links a,.audit-entry a{color:var(--zhu);text-decoration:none;margin:0 4px}
+.audit-entry{border:1px solid var(--jin);padding:4px 16px 12px;margin:18px 0;background:#f0e9d9;font-size:14px}
+.audit-entry h2{margin-top:14px}
 </style></head><body><div class="wrap">
-<header><div class="kicker">润泽说 · 道可道之楚辞 · v0.54.0</div>
+<header><div class="kicker">润泽说 · 道可道之楚辞 · v0.55.0</div>
 <h1>CC275　大招·第二章：无方与皓胶</h1>
 <div class="sub">卷十 大招　·　课号 CC275　·　十一节同构</div></header>
 <blockquote>卷十《大招章句第十》第二段落 · 本课 4 行<span class="tag">经</span> 4 句 · 自「魂乎归徕」至「白皓胶只」</blockquote>
@@ -160,33 +164,38 @@ footer{margin-top:30px;font-size:12px;color:var(--qing);text-align:center;line-h
 <section class="notes" id="notes">
 <div class="notes-h">附录 · 小字注解（逐句对应）</div>
 <p class="notes-lead">原文依 <code>book/CC275-无方与皓胶.md</code> 第二节<span class="tag">经</span>层4句（全篇「只」字句群按「每一自然句一行<span class="tag">经</span>」；一课四联、每联一自然句；句数随底本自然句读；八段段界与十一个结构段标签只作附注、不充当课界）逐句拆开，拆后合拢仍与底本逐字相同。 本课领辞行已计入<span class="tag">经</span>层自然句，与所领四言句同处一行、随逐句对照成行；不另作「领辞照录」层、不提为独立行、不删不改不并入别行。 <strong>卷十领辞口径</strong>：按 CSV 逐句核全篇领辞 30 见＝归徕类 23（魂乎归徕 18、魂兮归徕 2、魂魄归徕 2、魂乎徕归 1）＋无 X 类 7（魂乎无东 1、无南 2、无西 2、无北 1、无往 1），全部计入<span class="tag">经</span>与逐句对照，<strong>不启用 <code>leadci</code></strong>，以 <code>lingci_rule</code> 字段驱动附录凡例（沿用卷六字段、不改生成器判据）。<strong>与卷六《卜居》「领辞独立成行」、卷九《招魂》对话／叙事领辞独立成行的口径均不同</strong>：卷十领辞是韵文句群的前半句，与后半句共押只韵，拆行即破句读，故「领辞＋四言」同处一行；卷九「乱曰」乐章领辞按卷四先例走 <code>leadci</code>＋<code>leadci_note</code> 照录层、不计入逐句对照，<strong>卷十全篇无「乱曰」亦无「倡曰／少歌曰／重曰／讯曰／计曰」，无对象可挂，<code>leadci</code> 与 <code>leadci_note</code> 留空</strong>；<strong>「乱辞独立成课」在卷十不适用</strong>。只字句群按「每一自然句一行<span class="tag">经</span>」不按句对／排比组压行；八段段界只作附注、不充当课界。 小注逐条回指课稿第四节<span class="tag">训</span>层「底本注语辑录」（王逸《章句》／洪兴祖《补注》通行注语，已登记为本库已收引文）；附录只回指不另造，无注可引者记「—」。 注语只登记文本、不取为定论；本库未做逐字版本对校，异读与推算分歧由课稿第九节存疑负责，校记只回指不立断。 小字为排版层，不是低一等的内容：释文、小注、校记三段并列，皆不改<span class="tag">经</span>层一字。</p>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>魂乎归徕，无东无西，无南无北只。</div>
+<div class="note-row" id="n1"><div class="note-yuan"><span class="tag">经</span>魂乎归徕，无东无西，无南无北只。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>魂乎归徕，无东无西，无南无北啊。</p>
 <p class="note-xiao"><b>小注</b>王逸于此下作段末总释「言我精魂可徕归矣，无散东西南北，四方异俗，多贼害也」，总释下文四方之辞而非逐字训句；挂在被总释句群首句行并注明「王逸总释下文四方」；洪补／集注／新集注与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第5句「魂乎归徕，无东无西，无南无北只。」：<strong>魂乎归徕，无东无西，无南无北只</strong>（古本乎皆作兮／徕一作归／一云魂乎归兮／一云无东西而南北只）；有校者疑古本祇作「魂乎无东」四字、谓「归徕」及「无西无南无北只」七字为后人援注沾入，属校勘意见，本批不改经文、不补字、不定从不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>东有大海，溺水浟浟只。</div>
+<div class="note-row" id="n2"><div class="note-yuan"><span class="tag">经</span>东有大海，溺水浟浟只。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>东有大海，溺水浟浟啊。</p>
 <p class="note-xiao"><b>小注</b>王逸「浟浟，流貌」；溺一作弱；洪补／集注／新集注与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第6句「东有大海，溺水浟浟只。」：溺水浟浟只／溺一作弱；悠悠一作攸攸、一作修修，古作修修不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>螭龙并流，上下悠悠只。</div>
+<div class="note-row" id="n3"><div class="note-yuan"><span class="tag">经</span>螭龙并流，上下悠悠只。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>螭龙并流，上下悠悠啊。</p>
 <p class="note-xiao"><b>小注</b>王逸「悠悠，螭龙行貌」；洪补／集注／新集注与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第7句「螭龙并流，上下悠悠只。」：本课此句未见报告第 4 章所列实质异文不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>雾雨淫淫，白皓胶只。</div>
+<div class="note-row" id="n4"><div class="note-yuan"><span class="tag">经</span>雾雨淫淫，白皓胶只。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>雾雨淫淫，白皓胶啊。</p>
 <p class="note-xiao"><b>小注</b>王逸「皓胶，水冻貌」；朱熹「胶叶居幽反，一音豪」只作音读登记；洪补／集注／新集注与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第8句「雾雨淫淫，白皓胶只。」：白皓胶只／皓一作浩；胶叶居幽反，一音豪（集注音叶，只作音读登记）不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
 </section>
-<div class="pager"><span><a href="p/CC274.html">← 上一篇 CC274</a></span><span><a href="p/CC276.html">下一课 CC276 →</a></span></div>
+<div class="pager"><span><a href="CC274.html">← 上一篇 CC274</a></span><span><a href="CC276.html">下一课 CC276 →</a></span></div>
 <footer>底本 王逸《楚辞章句》 · 参校 洪兴祖《楚辞补注》<br>
 正文 CC BY-NC-SA 4.0 · 经文属公有领域 · 本页由 scripts/build_site.py 生成，不手改<br>
-润泽说 道可道之楚辞 v0.54.0（样张阶段 · 非全书）</footer>
+润泽说 道可道之楚辞 v0.55.0（样张阶段 · 非全书）<br>
+<span class="audit-links">样张｜v0.55.0｜<a href="../audit/index.html">全库通校</a> · <a href="../audit/variants.html">异文汇总 769</a> · <a href="../audit/registers.html">口径登记 569</a> · <a href="../audit/license.html">许可与引用</a> · <a href="../audit/BUILD.json">构建指纹</a>｜audit 8148/8148 · full_audit 11974/11974 PASS</span></footer>
 </div></body></html>

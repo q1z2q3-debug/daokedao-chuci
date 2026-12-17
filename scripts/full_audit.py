@@ -35,6 +35,7 @@ BASE = [ast.literal_eval(n.value) for n in ast.parse(src).body
         if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") == "BASE_VERSES"][0]
 
 groups: dict[str, dict] = {}
+REGISTER_LOG: list[tuple[str, bool, str]] = []
 
 def group(name):
     groups.setdefault(name, {"pass": 0, "fail": 0, "info": 0, "miss": []})
@@ -43,6 +44,7 @@ def chk(name, ok, note="", *, soft=False):
     g = groups.setdefault(name, {"pass": 0, "fail": 0, "info": 0, "miss": []})
     if soft:
         g["info"] += 1
+        REGISTER_LOG.append((name, ok, note))
         if not ok:
             g["miss"].append(note)
         return
@@ -85,7 +87,8 @@ sets = {
 for k, s in sets.items():
     chk("1 文件对账", s == set(ids), f"{k} 差集 {sorted(set(ids) ^ s)[:8]}")
 chk("1 文件对账", len(sets["课稿"]) == len(ids) == cat["count"] == cat["pages"], "数量不等")
-chk("1 文件对账", len(list(DOCS.rglob("*.html"))) == len(ids) + 1, "docs html 数")
+chk("1 文件对账", len(list(DOCS.rglob("*.html"))) == len(ids) + 5
+    and len(list((DOCS / "audit").glob("*.html"))) == 4, "docs html 数（含 4 验收入口页）")
 
 # ---------- 2 课号连排 / front matter / 卷次 ----------
 for i, c in enumerate(cat["chapters"], 1):
@@ -278,5 +281,25 @@ if "--csv" in sys.argv:
             gist = max(cands, key=lambda t: SequenceMatcher(None, key, t[:60]).ratio())[:300] if cands else ""
             w.writerow([v, q, i, yuan, j, gist])
     print(f"异文汇总已导出：{out}（{len(hits)} 行）")
+
+if "--registers" in sys.argv:
+    out = Path(sys.argv[sys.argv.index("--registers") + 1])
+    cmap = {"4 附录四行与注语回指": "register-backreference",
+            "6 十一节与四层": "layer-label", "10 跨课结构": "template-wording"}
+    with out.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["register_id", "category", "chapter", "status", "正文改动", "首次发现版本", "说明"])
+        for i, (name, ok, note) in enumerate(REGISTER_LOG, 1):
+            c = cmap.get(name, "其他")
+            m = re.search(r"CC\d{3}", note)
+            ch = m.group(0) if m else "全库"
+            if c == "register-backreference":
+                st = "已具回指" if ok else "待补回指入口"
+            elif c == "layer-label":
+                st = "待规范"
+            else:
+                st = "已登记"
+            w.writerow([f"REG-{i:04d}", c, ch, st, "否", "v0.54.0", note])
+    print(f"口径登记已导出：{out}（{len(REGISTER_LOG)} 行）")
 
 sys.exit(0 if tot_f == 0 else 1)

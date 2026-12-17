@@ -1,0 +1,47 @@
+{
+  "version": "0.55.0",
+  "stage": "样张阶段 · 非全书",
+  "commit": "8b640fcaa6684ff41698d16590870abbbc403612",
+  "built_at": "2026-12-17T22:54:33+08:00",
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "python": "3.12.12",
+  "os": "Linux",
+  "commands": [
+    "python3 scripts/audit.py",
+    "python3 scripts/full_audit.py",
+    "python3 scripts/meta_audit.py",
+    "python3 scripts/build_site.py"
+  ],
+  "script_sha256_16": {
+    "scripts/audit.py": "7d9b970a9c8b7667",
+    "scripts/full_audit.py": "855cf547c891803e",
+    "scripts/meta_audit.py": "2f9762d6a9233bb7",
+    "scripts/build_site.py": "dc2fa3e5d0f8c986"
+  },
+  "input_sha256_16": {
+    "book/chapters.json": "96b6a6bcb168a254",
+    "AUDIT-FULL.md": "35d425b6d28053b6",
+    "AUDIT-异文汇总.csv": "89e44f12490d183d",
+    "AUDIT-口径登记.csv": "a7c97c91bfad4281"
+  },
+  "audit": {
+    "pass": 8148,
+    "total": 8148,
+    "exit_code": 0
+  },
+  "full_audit": {
+    "pass": 11974,
+    "total": 11974,
+    "exit_code": 0
+  },
+  "counts": {
+    "chapters": 543,
+    "volumes": 17,
+    "jing_lines": 2915,
+    "note_rows": 4238,
+    "variants": 769,
+    "registers": 569,
+    "html_pages": 548
+  },
+  "known_failures_or_skips": []
+}

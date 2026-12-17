@@ -53,8 +53,12 @@ footer{margin-top:30px;font-size:12px;color:var(--qing);text-align:center;line-h
 .note-body p{margin:3px 0}
 .note-body b{font-weight:600;color:var(--qing);margin-right:6px;font-size:12px}
 .note-xiao{font-size:13px}
+.audit-links{display:inline-block;margin-top:6px;font-size:12px}
+.audit-links a,.audit-entry a{color:var(--zhu);text-decoration:none;margin:0 4px}
+.audit-entry{border:1px solid var(--jin);padding:4px 16px 12px;margin:18px 0;background:#f0e9d9;font-size:14px}
+.audit-entry h2{margin-top:14px}
 </style></head><body><div class="wrap">
-<header><div class="kicker">润泽说 · 道可道之楚辞 · v0.54.0</div>
+<header><div class="kicker">润泽说 · 道可道之楚辞 · v0.55.0</div>
 <h1>CC309　惜誓·第九章：无功与犬羊</h1>
 <div class="sub">卷十一 惜誓　·　课号 CC309　·　十一节同构</div></header>
 <blockquote>卷十一《惜誓章句第十一》第九段落 · 本课 5 行<span class="tag">经</span> 10 句 · 自「非重躯以虑难兮」至「又何以异虖犬羊」</blockquote>
@@ -174,69 +178,80 @@ footer{margin-top:30px;font-size:12px;color:var(--qing);text-align:center;line-h
 <section class="notes" id="notes">
 <div class="notes-h">附录 · 小字注解（逐句对应）</div>
 <p class="notes-lead">原文依 <code>book/CC309-无功与犬羊.md</code> 第二节<span class="tag">经</span>层10句（骚体「兮在上句末」句对逐联成行（一联＝一行<span class="tag">经</span>＝上下两句）；一课四联、句数随底本自然句读；三段（A 远游升天／B 乱世失所／C 卒章感叹）与王逸章句分注为界只作附注、不充当课界；一注跨两联不强求一联一注）逐句拆开，拆后合拢仍与底本逐字相同。 <strong>领辞照录</strong>：「已矣哉！」——「已矣哉」是<strong>感叹领辞而非乐章辞</strong>，前面没有「乱曰」；位在「非重躯以虑难兮，惜伤身之无功」之后、「独不见夫鸾凤之高翔兮」之前，王逸注亦不把它当句（「已矣哉！独不见夫鸾凤之高翔兮，乃集大皇之野」合为一条注），可见章句视之为领起下文的叹辞而非一句经文。依《离骚》卒章 <code>CC045</code> 先例（该课照录「乱曰：已矣哉！」）走 <code>leadci</code>＋<code>leadci_note</code> 领辞照录层、<strong>不计入逐句对照</strong>，不删不改不并入<span class="tag">经</span>层；与 <code>CC045</code> 同辞而体制不同（彼有「乱曰」、此无）。<strong>全篇无「乱曰／倡曰／少歌曰／重曰／讯曰／计曰」等乐章领辞，「乱辞独立成课」不适用</strong>，8 课 <code>leadci</code> 留空、以 <code>lingci_rule</code> 记「本课无领辞」；本批不启用 <code>lingci_rule: qinggan</code> 新开关、不另立「卒章感叹课」名目。与卷六对话领辞计入<span class="tag">经</span>、卷九「乱曰」乐章领辞照录、卷十领辞全入经层三套口径并置而不互冒。全文照录于此，不计入逐句对照10句；经文一字不改、注不回灌经文。 小注逐条回指课稿第四节<span class="tag">训</span>层「底本注语辑录」（王逸《章句》／洪兴祖《补注》通行注语，已登记为本库已收引文）；附录只回指不另造，无注可引者记「—」。 注语只登记文本、不取为定论；本库未做逐字版本对校，异读与推算分歧由课稿第九节存疑负责，校记只回指不立断。 小字为排版层，不是低一等的内容：释文、小注、校记三段并列，皆不改<span class="tag">经</span>层一字。</p>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>非重躯以虑难兮，</div>
+<div class="note-row" id="n1"><div class="note-yuan"><span class="tag">经</span>非重躯以虑难兮，</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>非重躯以虑难啊，</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第65句「非重躯以虑难兮」：躯一作体不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>惜伤身之无功。</div>
+<div class="note-row" id="n2"><div class="note-yuan"><span class="tag">经</span>惜伤身之无功。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>惜伤身之无功。</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第66句「惜伤身之无功」：功叶音光不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>独不见夫鸾凤之高翔兮，</div>
+<div class="note-row" id="n3"><div class="note-yuan"><span class="tag">经</span>独不见夫鸾凤之高翔兮，</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>独不见夫鸾凤之高翔啊，</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第68句「独不见夫鸾凤之高翔兮」：一无夫字不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>乃集大皇之壄。</div>
+<div class="note-row" id="n4"><div class="note-yuan"><span class="tag">经</span>乃集大皇之壄。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>乃集大皇之壄。</p>
 <p class="note-xiao"><b>小注</b>王逸可回指注条「王逸乙类短训「大皇之野，大荒之薮；一注云皇，美也，大美之薮」」承本句；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第69句「乃集大皇之壄」：大一名太皇；壄一作野；一注皇美也不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>循四极而回周兮，</div>
+<div class="note-row" id="n5"><div class="note-yuan"><span class="tag">经</span>循四极而回周兮，</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>循四极而回周啊，</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第70句「循四极而回周兮」：回一作佪；一作循四海以回周兮；一作以周览兮不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>见盛德而后下。</div>
+<div class="note-row" id="n6"><div class="note-yuan"><span class="tag">经</span>见盛德而后下。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>见盛德而后下。</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第71句「见盛德而后下」：后一下叶不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>彼圣人之神德兮，</div>
+<div class="note-row" id="n7"><div class="note-yuan"><span class="tag">经</span>彼圣人之神德兮，</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>彼圣人之神德啊，</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第72句「彼圣人之神德兮」：神德王校疑作圣德不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>远浊世而自藏。</div>
+<div class="note-row" id="n8"><div class="note-yuan"><span class="tag">经</span>远浊世而自藏。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>远浊世而自藏。</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第73句「远浊世而自藏」：藏一作臧不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>使麒麟可得羁而系兮，</div>
+<div class="note-row" id="n9"><div class="note-yuan"><span class="tag">经</span>使麒麟可得羁而系兮，</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>使麒麟可得羁而系啊，</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第74句「使麒麟可得羁而系兮」：一无得字；一本系下有之字不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
-<div class="note-row"><div class="note-yuan"><span class="tag">经</span>又何以异虖犬羊。</div>
+<div class="note-row" id="n10"><div class="note-yuan"><span class="tag">经</span>又何以异虖犬羊。</div>
 <div class="note-body">
 <p class="note-xiao"><b>释文</b>又何以异虖犬羊。</p>
 <p class="note-xiao"><b>小注</b>章句从略（王逸卷十一注分甲类逐联串讲「言……也」、乙类单词训诂、丙类「已解于《离骚经》／《九章》」跨卷注语约 40 条注段，本批除报告第 4 章可回指条目外未取得逐字原文；一注跨两联处按「章句分注为界」弹性归位、不强求一联一注；洪补名物音读、朱熹《集注》叶音与「背源而流竭」校改意见、王夫之《楚辞通释》、祝尧《古赋辩体》评语、蒋骥《山带阁注楚辞》、汪瑗《楚辞集解》、戴震《屈原赋注》均只列名留档、不作引据；<strong>《文选》根本未收《惜誓》，故不存在李善注、五臣注可引</strong>（此项明记「无」而非「未取得」）；《太平御览·凤／麒麟》与《艺文类聚·吊》仅见 ctext 并行句引文、不作引据主体。不用今译回填、不把今人串讲冒充「王逸曰」、不写成「王逸无注」。王逸解题全文归解题、不作第 1 句字训）；洪补／集注／通释／古赋辩体与今人注本训释作参校，只作解题与跨典注语登记、不取一家；不作地理坐实、作年编年、官制定论、君臣祸福说考证、心性论断语与分段复原。〔见课稿第四节·底本注语辑录〕</p>
 <p class="note-xiao"><b>校记</b>第75句「又何以异虖犬羊」：虖一作乎、夫不改经文、不作叶韵改读、不作补字改定（第九节）</p>
+<p class="note-xiao"><b>回指</b><a href="#s8">课稿第九节·存疑与异文</a> · <a href="#s3">第四节·底本注语辑录</a> · <a href="#notes">本附录凡例</a></p>
 </div></div>
 </section>
-<div class="pager"><span><a href="p/CC308.html">← 上一篇 CC308</a></span><span><a href="p/CC310.html">下一课 CC310 →</a></span></div>
+<div class="pager"><span><a href="CC308.html">← 上一篇 CC308</a></span><span><a href="CC310.html">下一课 CC310 →</a></span></div>
 <footer>底本 王逸《楚辞章句》 · 参校 洪兴祖《楚辞补注》<br>
 正文 CC BY-NC-SA 4.0 · 经文属公有领域 · 本页由 scripts/build_site.py 生成，不手改<br>
-润泽说 道可道之楚辞 v0.54.0（样张阶段 · 非全书）</footer>
+润泽说 道可道之楚辞 v0.55.0（样张阶段 · 非全书）<br>
+<span class="audit-links">样张｜v0.55.0｜<a href="../audit/index.html">全库通校</a> · <a href="../audit/variants.html">异文汇总 769</a> · <a href="../audit/registers.html">口径登记 569</a> · <a href="../audit/license.html">许可与引用</a> · <a href="../audit/BUILD.json">构建指纹</a>｜audit 8148/8148 · full_audit 11974/11974 PASS</span></footer>
 </div></body></html>
